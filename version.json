@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.7.7",
-  "versionCode": 44,
-  "apkName": "Zentra-v2.7.7-stable.apk",
-  "apkSize": 7270706,
-  "sha256": "f4565f594a55eeacf9691937e44b32104d28a36550581f5e9cd057bea0566e6a",
+  "latestVersion": "2.7.8",
+  "versionCode": 45,
+  "apkName": "Zentra-v2.7.8-stable.apk",
+  "apkSize": 7287082,
+  "sha256": "ad3400ae349d11f72cde32d2b9799361ab68a801642bdfc877225a5e19c7e58c",
   "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "Zentra Music service is currently unavailable. Thank you for listening.",
-  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.7-stable/Zentra-v2.7.7-stable.apk",
-  "releaseNotes": "- Optional Encrypted Google Login (AndroidKeyStore AES-256-GCM + SAPISIDHASH): Sign in via dedicated WebView with strict anonymous streaming /player cookie isolation\n- Full 2-Way YouTube Music Sync: Sync playlists (including private playlists & setVideoId edits), liked songs, saved albums, and subscribed artists without touching pure-local playlists\n- Authenticated Personalized Home Feed & Account Hub: Live personalized FEmusic_home recommendations with automatic login/logout refresh, minimalist Zentra Account Hub, & full-bleed editorial Playlist hero header"
+  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.8-stable/Zentra-v2.7.8-stable.apk",
+  "releaseNotes": "- Sign-Out Cleanup & Silent Auto-Sync: Optional checkbox to remove synced YTM playlists & bookmarks on sign-out, silent 15-minute cooldown auto-sync on resume + Library pull-to-refresh, & streamlined Account Hub\n- Edge-to-Edge Artist Hero & Live Stats: Crystal-clear unblurred Artist Hero with theme-matched collapsing top bar and expandable About Artist card showing live subscribers & monthly audience\n- Circular MiniPlayer Progress Rings & Player Fixes: OpenTune-style circular Play/Pause progress rings on both Main & Queue MiniPlayers, single-check CC caption fix, Radio double-spinner fix + disk-cached fast loading, and bare minimalist UI polish"
 }
