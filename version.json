@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.7.9",
-  "versionCode": 46,
-  "apkName": "Zentra-v2.7.9-stable.apk",
-  "apkSize": 7305018,
-  "sha256": "a9e35a7dcc79b6a3c6bd6c0aba97f5b9c02f97fbf92a1ed42a40c0f6e89235c3",
+  "latestVersion": "2.8.0",
+  "versionCode": 47,
+  "apkName": "Zentra-v2.8.0-stable.apk",
+  "apkSize": 7305122,
+  "sha256": "305fb8ab38b95d4ac4e2157c9f8db8ee0d5f7c8762b92c79b352e2a30f222837",
   "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "Zentra Music service is currently unavailable. Thank you for listening.",
-  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.9-stable/Zentra-v2.7.9-stable.apk",
-  "releaseNotes": "- Hybrid Chronological History Screen: Device listening log grouped by date (Today, Yesterday, This Week, Earlier) with inline search & single/all deletion, plus an optional authenticated YouTube Music (FEmusic_history) tab when signed in\n- Home Quick Access & Navigation: Bare minimalist History icon beside the Account Hub avatar and clickable Listen Again > header linking directly to History\n- Instant Auto-Update Popup & Explore SF Pro Polish: Cold-launch update detection piggybacked directly onto syncRemoteGate with zero 6-hour delay or extra HTTP calls, plus refined sleek SF Pro typography across Explore & Moods/Genres"
+  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.8.0-stable/Zentra-v2.8.0-stable.apk",
+  "releaseNotes": "- Global SF Pro SemiBold Typography Cap: Unified sleek SemiBold headings across Home, Explore, and Library with zero heavy Bold text anywhere in the app\n- Minimalist History Redesign: Clean single overflow menu with Remove from history, same-day deduplication (keeping latest play per day), 50-item progressive pagination, and non-destructive Clear History preserving local Listen Again & Replay stats\n- Hybrid History & Instant Auto-Update: Device date-grouped playback log + optional authenticated YouTube Music (FEmusic_history) tab when signed in, Home header History button & Listen Again > shortcut, and zero-delay cold-launch update detection"
 }

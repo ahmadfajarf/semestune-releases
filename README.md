@@ -4,7 +4,7 @@
 
 **An ad-free, high-fidelity music & HD music video streaming experience built for Android and Windows Desktop.**
 
-[![Android Release](https://img.shields.io/badge/Android-v2.7.9-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.7.9-stable.apk)
+[![Android Release](https://img.shields.io/badge/Android-v2.8.0-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.0-stable.apk)
 [![Windows Desktop](https://img.shields.io/badge/Windows-v2.2.2-118EE9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-x64-setup.exe)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-059669?style=for-the-badge)](#one-click-direct-downloads)
 [![License](https://img.shields.io/badge/License-GPL--3.0-FF2E54?style=for-the-badge)](./LICENSE)
@@ -19,7 +19,7 @@ All official release binaries are hosted on **[GitHub Releases](https://github.c
 
 | Platform | Package | Version | Direct Download Link | Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Android Mobile** | Signed APK (`Android 8.0+`) | `v2.7.9` | [Download `Zentra-v2.7.9-stable.apk`](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.7.9-stable.apk) | `6.97 MiB` (`7,305,018` B) | `a9e35a7dcc79b6a3c6bd6c0aba97f5b9c02f97fbf92a1ed42a40c0f6e89235c3` |
+| **Android Mobile** | Signed APK (`Android 8.0+`) | `v2.8.0` | [Download `Zentra-v2.8.0-stable.apk`](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.0-stable.apk) | `6.97 MiB` (`7,305,122` B) | `305fb8ab38b95d4ac4e2157c9f8db8ee0d5f7c8762b92c79b352e2a30f222837` |
 | **Windows Desktop** | Setup Installer (`64-bit`) | `v2.2.2` | [Download `Zentra-Music-2.2.2-x64-setup.exe`](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-x64-setup.exe) | `5.14 MiB` (`5,392,410` B) | `ca91497817bcc6c9a493f1bc18a793d4b805e7b7172670baf92d6251ac2a1a19` |
 | **Windows Desktop** | Standalone Portable (`64-bit`) | `v2.2.2` | [Download `Zentra-Music-2.2.2-portable.exe`](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-portable.exe) | `11.27 MiB` (`11,813,888` B) | `6a31fdce2fda737430d64690519ed16b8fd1e4c06c270e643cebf6dd5459e906` |
 
@@ -39,7 +39,7 @@ All official release binaries are hosted on **[GitHub Releases](https://github.c
 ## Quick Installation & Integrity Verification
 
 ### Android (`Android 8.0+`)
-1. Download **`Zentra-v2.7.9-stable.apk`** from the downloads table above.
+1. Download **`Zentra-v2.8.0-stable.apk`** from the downloads table above.
 2. Open the `.apk` file on your Android device and allow **Install unknown apps** if prompted.
 3. Tap **Install** and launch **Zentra**. Future releases update automatically in-app.
 
@@ -49,10 +49,10 @@ All official release binaries are hosted on **[GitHub Releases](https://github.c
 
 ### SHA-256 Verification
 ```powershell
-Get-FileHash .\Zentra-v2.7.9-stable.apk -Algorithm SHA256
+Get-FileHash .\Zentra-v2.8.0-stable.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Zentra-v2.7.9-stable.apk Zentra-Music-2.2.2-x64-setup.exe Zentra-Music-2.2.2-portable.exe
+sha256sum Zentra-v2.8.0-stable.apk Zentra-Music-2.2.2-x64-setup.exe Zentra-Music-2.2.2-portable.exe
 ```
 
 ---
