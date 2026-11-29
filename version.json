@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.7.6",
-  "versionCode": 43,
-  "apkName": "Zentra-v2.7.6-stable.apk",
-  "apkSize": 7188790,
-  "sha256": "ef4d0fc25c8629b6eabbf999b8a1b7c433293baba291715aeb04236bee18afb7",
+  "latestVersion": "2.7.7",
+  "versionCode": 44,
+  "apkName": "Zentra-v2.7.7-stable.apk",
+  "apkSize": 7270706,
+  "sha256": "f4565f594a55eeacf9691937e44b32104d28a36550581f5e9cd057bea0566e6a",
   "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "Zentra Music service is currently unavailable. Thank you for listening.",
-  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.6-stable/Zentra-v2.7.6-stable.apk",
-  "releaseNotes": "- App Language Switcher (10 Popular Languages + System Default): Flag-icon language picker under Settings with instant live UI switching, synchronous cold-start bootstrap, and full coverage across Home, Explore, Library, Settings, Replay, Local Music, Radio, and Player screens\n- Universal Library Confirmation & Visual Polish: Unified confirmation dialog across all 7 destructive/removal actions in Library (Liked Songs, Downloaded tracks & offline collections, Albums, Artists, Local Playlists, and Saved Playlists), plus consistent passive trailing icon tints across all theme modes\n- Explore & Moods Cold-Start Speedup: Viewport-only lazy artwork enrichment, 44x smaller InnerTube browse masks, top-8 Explore + Coil prefetch warm-up, and preserved Moods cache across updates"
+  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.7-stable/Zentra-v2.7.7-stable.apk",
+  "releaseNotes": "- Optional Encrypted Google Login (AndroidKeyStore AES-256-GCM + SAPISIDHASH): Sign in via dedicated WebView with strict anonymous streaming /player cookie isolation\n- Full 2-Way YouTube Music Sync: Sync playlists (including private playlists & setVideoId edits), liked songs, saved albums, and subscribed artists without touching pure-local playlists\n- Authenticated Personalized Home Feed & Account Hub: Live personalized FEmusic_home recommendations with automatic login/logout refresh, minimalist Zentra Account Hub, & full-bleed editorial Playlist hero header"
 }
