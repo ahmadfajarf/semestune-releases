@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.7.8",
-  "versionCode": 45,
-  "apkName": "Zentra-v2.7.8-stable.apk",
-  "apkSize": 7287082,
-  "sha256": "ad3400ae349d11f72cde32d2b9799361ab68a801642bdfc877225a5e19c7e58c",
+  "latestVersion": "2.7.9",
+  "versionCode": 46,
+  "apkName": "Zentra-v2.7.9-stable.apk",
+  "apkSize": 7305018,
+  "sha256": "a9e35a7dcc79b6a3c6bd6c0aba97f5b9c02f97fbf92a1ed42a40c0f6e89235c3",
   "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "Zentra Music service is currently unavailable. Thank you for listening.",
-  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.8-stable/Zentra-v2.7.8-stable.apk",
-  "releaseNotes": "- Sign-Out Cleanup & Silent Auto-Sync: Optional checkbox to remove synced YTM playlists & bookmarks on sign-out, silent 15-minute cooldown auto-sync on resume + Library pull-to-refresh, & streamlined Account Hub\n- Edge-to-Edge Artist Hero & Live Stats: Crystal-clear unblurred Artist Hero with theme-matched collapsing top bar and expandable About Artist card showing live subscribers & monthly audience\n- Circular MiniPlayer Progress Rings & Player Fixes: OpenTune-style circular Play/Pause progress rings on both Main & Queue MiniPlayers, single-check CC caption fix, Radio double-spinner fix + disk-cached fast loading, and bare minimalist UI polish"
+  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.7.9-stable/Zentra-v2.7.9-stable.apk",
+  "releaseNotes": "- Hybrid Chronological History Screen: Device listening log grouped by date (Today, Yesterday, This Week, Earlier) with inline search & single/all deletion, plus an optional authenticated YouTube Music (FEmusic_history) tab when signed in\n- Home Quick Access & Navigation: Bare minimalist History icon beside the Account Hub avatar and clickable Listen Again > header linking directly to History\n- Instant Auto-Update Popup & Explore SF Pro Polish: Cold-launch update detection piggybacked directly onto syncRemoteGate with zero 6-hour delay or extra HTTP calls, plus refined sleek SF Pro typography across Explore & Moods/Genres"
 }
