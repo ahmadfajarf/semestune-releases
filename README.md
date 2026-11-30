@@ -61,11 +61,10 @@ sha256sum Zentra-v2.8.0-stable.apk Zentra-Music-2.2.2-x64-setup.exe Zentra-Music
 
 Zentra Music gratefully acknowledges the inspiration, open-source ecosystems, and services behind these communities and platforms:
 
-- **SimpMusic**
 - **Metrolist**
 - **BitChord**
-- **Mochi**
-- **YouTube Music (YTM)**
+- **OpenTune**
+- **YouTube Music**
 - **Google**
 
 ---
