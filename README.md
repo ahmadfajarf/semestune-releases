@@ -4,9 +4,9 @@
 
 Minimalist, privacy-first cross-platform music, music video, local audio &amp; live radio player for Android &amp; Windows.
 
-[![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
-[![Latest Release](https://img.shields.io/github/v/release/ahmadfajarf/zentra-releases?style=for-the-badge&label=Latest%20Release&color=7C3AED)](https://github.com/ahmadfajarf/zentra-releases/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/zentra-releases/total?style=for-the-badge&label=Total%20Downloads&color=10B981)](https://github.com/ahmadfajarf/zentra-releases/releases)
+[![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/ahmadfajarf/zentra-releases?style=for-the-badge&label=Latest%20Release&color=7C3AED&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/zentra-releases/total?style=for-the-badge&label=Total%20Downloads&color=10B981&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases)
 
 <br />
 
@@ -20,9 +20,9 @@ Minimalist, privacy-first cross-platform music, music video, local audio &amp; l
 
 ## Direct Downloads
 
-[![Android APK v2.8.2-stable](https://img.shields.io/badge/Android%20APK-v2.8.2--stable-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.2-stable.apk)
-[![Windows Installer v2.3.1](https://img.shields.io/badge/Windows%20Installer-v2.3.1-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.1-x64-setup.exe)
-[![Windows Portable v2.3.1](https://img.shields.io/badge/Windows%20Portable-v2.3.1-6366F1?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.1-portable.exe)
+[![Android APK v2.8.2-stable](https://img.shields.io/badge/Android%20APK-v2.8.2--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.2-stable.apk)
+[![Windows Installer v2.3.1](https://img.shields.io/badge/Windows%20Installer-v2.3.1-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.1-x64-setup.exe)
+[![Windows Portable v2.3.1](https://img.shields.io/badge/Windows%20Portable-v2.3.1-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.1-portable.exe)
 
 Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-releases/releases)
 
