@@ -2,14 +2,15 @@
 
 # Zentra Music
 
-Minimalist, privacy-first cross-platform YouTube Music &amp; local audio player for Android &amp; Windows.
+Minimalist, privacy-first cross-platform music, music video, local audio &amp; live radio player for Android &amp; Windows.
 
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
-[![Android v2.8.0-stable](https://img.shields.io/badge/Android-v2.8.0--stable-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.0-stable.apk)
-[![Windows v2.2.2](https://img.shields.io/badge/Windows-v2.2.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-x64-setup.exe)
-[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/zentra-releases/total?style=for-the-badge&color=1f2937)](https://github.com/ahmadfajarf/zentra-releases/releases)
+[![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/ahmadfajarf/zentra-releases?style=for-the-badge&label=Latest%20Release&color=7C3AED)](https://github.com/ahmadfajarf/zentra-releases/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/zentra-releases/total?style=for-the-badge&label=Total%20Downloads&color=10B981)](https://github.com/ahmadfajarf/zentra-releases/releases)
 
-<!-- SHOWCASE_BANNER_SLOT -->
+<br />
+
+<img src="./assets/zentra-showcase.png" alt="Zentra Music across Windows &amp; Android" width="100%" />
 
 </div>
 
@@ -19,15 +20,16 @@ Minimalist, privacy-first cross-platform YouTube Music &amp; local audio player 
 
 ## Direct Downloads
 
-[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-APK%20%C2%B7%20v2.8.0-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.0-stable.apk)
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%C2%B7%20v2.2.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-x64-setup.exe)
-[![Windows Portable](https://img.shields.io/badge/Windows%20Portable-v2.2.2-334155?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-portable.exe)
-[![All Releases & Changelog](https://img.shields.io/badge/All%20Releases-Changelog-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases)
+[![Android APK v2.8.0-stable](https://img.shields.io/badge/Android%20APK-v2.8.0--stable-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.0-stable.apk)
+[![Windows Installer v2.2.2](https://img.shields.io/badge/Windows%20Installer-v2.2.2-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-x64-setup.exe)
+[![Windows Portable v2.2.2](https://img.shields.io/badge/Windows%20Portable-v2.2.2-6366F1?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.2.2-portable.exe)
+
+Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-releases/releases)
 
 </div>
 
 <details>
-<summary><strong>SHA-256 Checksums &amp; File Sizes (Verify Downloads)</strong></summary>
+<summary><strong>SHA-256 Checksums &amp; File Sizes</strong></summary>
 
 <br />
 
@@ -51,7 +53,7 @@ Get-FileHash .\Zentra-v2.8.0-stable.apk, .\Zentra-Music-2.2.2-x64-setup.exe, .\Z
 
 | Capability | Description |
 | :--- | :--- |
-| **High-Performance Streaming &amp; Local Audio** | Ad-free music and HD music video playback alongside seamless device audio (MP3, FLAC, AAC) with a built-in 5-band equalizer, sub-bass boost, and desktop spatial audio support. |
+| **High-Performance Streaming &amp; Local Audio** | Ad-free music, HD music videos, live internet radio, and local device audio (MP3, FLAC, AAC) with built-in 5-band equalizer, sub-bass boost, and spatial audio support. |
 | **Word-Synced Lyrics Pipeline** | Multi-source word-level and line-synced lyrics engine with instant in-app translation and romanization support. |
 | **Privacy-First Optional Google Sync** | Optionally sign in to sync your YouTube Music playlists, liked songs, library, and personalized Home feed — or listen completely signed out. |
 | **Hybrid History &amp; Listening Replay** | Chronological on-device playback log grouped by date, optional authenticated YouTube Music history tab, and yearly/monthly Replay insights. |
@@ -61,8 +63,8 @@ Get-FileHash .\Zentra-v2.8.0-stable.apk, .\Zentra-Music-2.2.2-x64-setup.exe, .\Z
 
 ## Privacy &amp; Architecture
 
-- **Anonymous `/player` Streaming:** Audio and video stream resolution stays completely anonymous — Google session cookies and third-party integration credentials are never attached to stream playback requests.
-- **On-Device Encrypted Tokens:** Optional Google session credentials are encrypted at rest on your device using Android KeyStore AES-256-GCM and never written to plaintext preferences.
+- **Anonymous `/player` Streaming:** Audio and video stream resolution stays completely anonymous — session cookies and integration tokens are never attached to stream playback requests.
+- **On-Device Encrypted Tokens:** Optional Google session credentials and integration tokens are encrypted at rest on your device using Android KeyStore AES-256-GCM and never written to plaintext preferences.
 - **Zero Telemetry:** No analytics SDKs, ad networks, usage tracking, or background profiling.
 
 ---
