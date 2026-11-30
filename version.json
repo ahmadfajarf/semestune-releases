@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.8.0",
-  "versionCode": 47,
-  "apkName": "Zentra-v2.8.0-stable.apk",
-  "apkSize": 7305122,
-  "sha256": "305fb8ab38b95d4ac4e2157c9f8db8ee0d5f7c8762b92c79b352e2a30f222837",
+  "latestVersion": "2.8.1",
+  "versionCode": 48,
+  "apkName": "Zentra-v2.8.1-stable.apk",
+  "apkSize": 7394954,
+  "sha256": "0c369413dd6bf376ddd108d6dafc0f6df112cb19c5efde4c6ae8d412590c21b7",
   "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "Zentra Music service is currently unavailable. Thank you for listening.",
-  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.8.0-stable/Zentra-v2.8.0-stable.apk",
-  "releaseNotes": "- Global SF Pro SemiBold Typography Cap: Unified sleek SemiBold headings across Home, Explore, and Library with zero heavy Bold text anywhere in the app\n- Minimalist History Redesign: Clean single overflow menu with Remove from history, same-day deduplication (keeping latest play per day), 50-item progressive pagination, and non-destructive Clear History preserving local Listen Again & Replay stats\n- Hybrid History & Instant Auto-Update: Device date-grouped playback log + optional authenticated YouTube Music (FEmusic_history) tab when signed in, Home header History button & Listen Again > shortcut, and zero-delay cold-launch update detection"
+  "downloadUrl": "https://github.com/ahmadfajarf/zentra-releases/releases/download/v2.8.1-stable/Zentra-v2.8.1-stable.apk",
+  "releaseNotes": "- New Account & Integrations Hub: Manage YouTube Music sync plus opt-in Spotify playlists & Song Mode Canvas, Discord Rich Presence (native WebView sign-in), Last.fm scrobbling (username/password), and ListenBrainz scrobbling — encrypted AES-256-GCM on-device while /player streaming stays 100% anonymous\n- Upgraded Lyrics Pipeline & Smooth Performance: Added BetterLyrics Portato, standalone BiniLyrics, and extra LyricsPlus mirrors; eliminated lyrics-open frame drops and moved floating utility icons to the bottom-right thumb zone\n- Streamlined Controls & Visual Polish: Custom Lyrics/Equalizer/∞ Start Mix icons, streamlined Update dialog, borderless History search, transparent Play All & Connect actions, softened 5% Artist Hero fade, and minimalist Queue header with smooth red swipe-to-delete and Undo label"
 }
