@@ -1,16 +1,16 @@
 <div align="center">
 
-# Zentra Music
+# SemesTune
 
 Minimalist, privacy-first cross-platform music, music video, local audio &amp; live radio player for Android &amp; Windows.
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Latest Release](https://img.shields.io/github/v/release/ahmadfajarf/zentra-releases?style=for-the-badge&label=Latest%20Release&color=7C3AED&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/zentra-releases/total?style=for-the-badge&label=Total%20Downloads&color=10B981&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases)
+[![Latest Release](https://img.shields.io/github/v/release/ahmadfajarf/semestune-releases?style=for-the-badge&label=Latest%20Release&color=7C3AED&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/ahmadfajarf/semestune-releases/total?style=for-the-badge&label=Total%20Downloads&color=10B981&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases)
 
 <br />
 
-<img src="./assets/zentra-showcase.png" alt="Zentra Music across Windows &amp; Android" width="100%" />
+<img src="./assets/zentra-showcase.png" alt="SemesTune across Windows &amp; Android" width="100%" />
 
 </div>
 
@@ -20,11 +20,11 @@ Minimalist, privacy-first cross-platform music, music video, local audio &amp; l
 
 ## Direct Downloads
 
-[![Android APK v2.8.6-stable](https://img.shields.io/badge/Android%20APK-v2.8.6--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.6-stable.apk)
-[![Windows Installer v2.3.5](https://img.shields.io/badge/Windows%20Installer-v2.3.5-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.5-x64-setup.exe)
-[![Windows Portable v2.3.5](https://img.shields.io/badge/Windows%20Portable-v2.3.5-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.5-portable.exe)
+[![Android APK v2.9.0-stable](https://img.shields.io/badge/Android%20APK-v2.9.0--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-v2.9.0-stable.apk)
+[![Windows Installer v2.4.0](https://img.shields.io/badge/Windows%20Installer-v2.4.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-2.4.0-x64-setup.exe)
+[![Windows Portable v2.4.0](https://img.shields.io/badge/Windows%20Portable-v2.4.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-2.4.0-portable.exe)
 
-Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-releases/releases)
+Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-releases/releases)
 
 </div>
 
@@ -35,14 +35,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-rel
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`Zentra-v2.8.6-stable.apk`) | `v2.8.6-stable` (`53`) | `6.70 MiB` (`7,028,019` bytes) | `f9b1d0c44320c1383eef44357a96a800e882a3f4f6751a2beff3536b8ae947c2` |
-| **Windows (`x64`)** | Setup Installer (`Zentra-Music-2.3.5-x64-setup.exe`) | `v2.3.5` | `4.67 MiB` (`4,901,411` bytes) | `48f57935b6de6ec65ed54e21f48f9446f826135aef00da3889fc60a682e5c386` |
-| **Windows (`x64`)** | Standalone Portable (`Zentra-Music-2.3.5-portable.exe`) | `v2.3.5` | `10.98 MiB` (`11,515,392` bytes) | `f4891766654ec8b02b72fcaf856953938fe766b240a221285a791819ca3b34a6` |
+| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v2.9.0-stable.apk`) | `v2.9.0-stable` (`54`) | `6.72 MiB` (`7,044,471` bytes) | `93833c9e97fc185aa1388dbcb8807456a26d08500abe4a21f5d207935109bf7a` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.4.0-x64-setup.exe`) | `v2.4.0` | `4.67 MiB` (`4,900,270` bytes) | `5c2a9e5295a5de6e461d15415cb9027f80dc68eaee112bd8614ea8d43ea01bdc` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.4.0-portable.exe`) | `v2.4.0` | `10.99 MiB` (`11,525,120` bytes) | `4714a359570ba877e094b747dacedb1c750079463246a1c94cd8f373e7df0a9f` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Zentra-v2.8.6-stable.apk, .\Zentra-Music-2.3.5-x64-setup.exe, .\Zentra-Music-2.3.5-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v2.9.0-stable.apk, .\SemesTune-2.4.0-x64-setup.exe, .\SemesTune-2.4.0-portable.exe -Algorithm SHA256
 ```
 
 </details>
@@ -71,16 +71,16 @@ Get-FileHash .\Zentra-v2.8.6-stable.apk, .\Zentra-Music-2.3.5-x64-setup.exe, .\Z
 
 ## License
 
-Zentra Music is distributed as free and open software under the **GNU General Public License v3.0 (GPL-3.0)**.
+SemesTune is distributed as free and open software under the **GNU General Public License v3.0 (GPL-3.0)**.
 You are free to use, study, share, and modify this software under the terms of the [LICENSE](./LICENSE).
 
-> *Disclaimer: Zentra Music is an independent open-distribution project and is not affiliated with, endorsed by, or officially connected to Google LLC, YouTube, or YouTube Music. All media content, metadata, artwork, and lyrics remain the property of their respective copyright holders.*
+> *Disclaimer: SemesTune is an independent open-distribution project and is not affiliated with, endorsed by, or officially connected to Google LLC, YouTube, or YouTube Music. All media content, metadata, artwork, and lyrics remain the property of their respective copyright holders.*
 
 ---
 
 ## Credits &amp; Acknowledgements
 
-Zentra Music gratefully acknowledges the inspiration, open-source ecosystems, and services behind these communities and platforms:
+SemesTune gratefully acknowledges the inspiration, open-source ecosystems, and services behind these communities and platforms:
 
 - **Metrolist**
 - **BitChord**
