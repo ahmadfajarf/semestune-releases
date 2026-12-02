@@ -20,9 +20,9 @@ Minimalist, privacy-first cross-platform music, music video, local audio &amp; l
 
 ## Direct Downloads
 
-[![Android APK v2.8.5-stable](https://img.shields.io/badge/Android%20APK-v2.8.5--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.5-stable.apk)
-[![Windows Installer v2.3.4](https://img.shields.io/badge/Windows%20Installer-v2.3.4-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.4-x64-setup.exe)
-[![Windows Portable v2.3.4](https://img.shields.io/badge/Windows%20Portable-v2.3.4-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.4-portable.exe)
+[![Android APK v2.8.6-stable](https://img.shields.io/badge/Android%20APK-v2.8.6--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-v2.8.6-stable.apk)
+[![Windows Installer v2.3.5](https://img.shields.io/badge/Windows%20Installer-v2.3.5-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.5-x64-setup.exe)
+[![Windows Portable v2.3.5](https://img.shields.io/badge/Windows%20Portable-v2.3.5-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/zentra-releases/releases/latest/download/Zentra-Music-2.3.5-portable.exe)
 
 Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-releases/releases)
 
@@ -35,14 +35,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/zentra-rel
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`Zentra-v2.8.5-stable.apk`) | `v2.8.5-stable` (`52`) | `6.70 MiB` (`7,029,407` bytes) | `f1cbbe5d1730f07a399524b2c24b549b8ac85a1ba36c6d4e5094498be634285f` |
-| **Windows (`x64`)** | Setup Installer (`Zentra-Music-2.3.4-x64-setup.exe`) | `v2.3.4` | `4.67 MiB` (`4,893,870` bytes) | `65a73dc170a8becc4ca5e12a1c9d681f6cafc19246e6902e78db56b071f1a4ff` |
-| **Windows (`x64`)** | Standalone Portable (`Zentra-Music-2.3.4-portable.exe`) | `v2.3.4` | `10.98 MiB` (`11,511,296` bytes) | `065e27b28689e874e46cee978aaf9a0e6b0e1f16c75a6f4a4f49acf02a9966f0` |
+| **Android (`Android 8.0+`)** | Signed APK (`Zentra-v2.8.6-stable.apk`) | `v2.8.6-stable` (`53`) | `6.70 MiB` (`7,028,019` bytes) | `f9b1d0c44320c1383eef44357a96a800e882a3f4f6751a2beff3536b8ae947c2` |
+| **Windows (`x64`)** | Setup Installer (`Zentra-Music-2.3.5-x64-setup.exe`) | `v2.3.5` | `4.67 MiB` (`4,901,411` bytes) | `48f57935b6de6ec65ed54e21f48f9446f826135aef00da3889fc60a682e5c386` |
+| **Windows (`x64`)** | Standalone Portable (`Zentra-Music-2.3.5-portable.exe`) | `v2.3.5` | `10.98 MiB` (`11,515,392` bytes) | `f4891766654ec8b02b72fcaf856953938fe766b240a221285a791819ca3b34a6` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Zentra-v2.8.5-stable.apk, .\Zentra-Music-2.3.4-x64-setup.exe, .\Zentra-Music-2.3.4-portable.exe -Algorithm SHA256
+Get-FileHash .\Zentra-v2.8.6-stable.apk, .\Zentra-Music-2.3.5-x64-setup.exe, .\Zentra-Music-2.3.5-portable.exe -Algorithm SHA256
 ```
 
 </details>
