@@ -11,7 +11,7 @@ Minimalist, privacy-first cross-platform music, music video, local audio &amp; l
 
 <br />
 
-<img src="./assets/zentra-showcase.png" alt="SemesTune across Windows &amp; Android" width="100%" />
+<img src="./assets/semestune-showcase.png" alt="SemesTune across Windows &amp; Android" width="100%" />
 
 </div>
 
