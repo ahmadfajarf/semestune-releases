@@ -73,10 +73,8 @@ You are free to use, study, share, and modify this software under the terms of t
 
 ## Credits &amp; Acknowledgements
 
-SemesTune gratefully acknowledges the inspiration, open-source ecosystems, and services behind these communities and platforms:
+SemesTune gratefully acknowledges the inspiration and open-source ecosystems behind these projects:
 
-- **Metrolist**
-- **BitChord**
-- **OpenTune**
-- **YouTube Music**
-- **Google**
+- **[Metrolist](https://github.com/metrolistgroup/metrolist)**
+- **[BitChord](https://github.com/kushagrasinghx/BitChord)**
+- **[OpenTune](https://github.com/justshivv/Opentune)**
