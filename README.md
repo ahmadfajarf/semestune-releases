@@ -2,12 +2,12 @@
 
 # SemesTune
 
-Minimalist, privacy-first cross-platform music, music video, local audio &amp; live radio player for Android &amp; Windows.
+Minimalist, privacy-first cross-platform music, music video &amp; local audio player for Android &amp; Windows.
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Android APK v3.0.0-stable](https://img.shields.io/badge/Android%20APK-v3.0.0--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-v3.0.0-stable.apk)
-[![Windows Installer v2.5.0](https://img.shields.io/badge/Windows%20Installer-v2.5.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-2.5.0-x64-setup.exe)
-[![Windows Portable v2.5.0](https://img.shields.io/badge/Windows%20Portable-v2.5.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/latest/download/SemesTune-2.5.0-portable.exe)
+[![Android APK v3.0.2-stable](https://img.shields.io/badge/Android%20APK-v3.0.2--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.0.2-stable/SemesTune-v3.0.2-stable.apk)
+[![Windows Installer v2.5.2](https://img.shields.io/badge/Windows%20Installer-v2.5.2-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.2/SemesTune-2.5.2-x64-setup.exe)
+[![Windows Portable v2.5.2](https://img.shields.io/badge/Windows%20Portable-v2.5.2-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.2/SemesTune-2.5.2-portable.exe)
 
 <br />
 
@@ -28,14 +28,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.0.0-stable.apk`) | `v3.0.0-stable` (`64`) | `7.39 MiB` (`7,745,182` bytes) | `acb84b9712378375848f5358fc915177cf7f7715b0155279550a4354c477c2a3` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.5.0-x64-setup.exe`) | `v2.5.0` | `5.17 MiB` (`5,418,229` bytes) | `289c36db41d2433e9737cabe4e651ad1b2ef8266f7f8dd979a48390b67d5d65a` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.5.0-portable.exe`) | `v2.5.0` | `12.03 MiB` (`12,611,072` bytes) | `f2b42d2fed11c8fe064e8684049ec41a2843d473808a21a6015719551db6476f` |
+| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.0.2-stable.apk`) | `v3.0.2-stable` (`66`) | `7.36 MiB` (`7,718,457` bytes) | `6c40b6c6ed75b2f2829d90d0be070dc9768236f8d61271e16d3ed5fad9eb4973` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.5.2-x64-setup.exe`) | `v2.5.2` | `5.10 MiB` (`5,345,158` bytes) | `4ec033c468204dcca54a9da43300d3a9570e25be360fcba2104330ce7465ea2c` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.5.2-portable.exe`) | `v2.5.2` | `11.95 MiB` (`12,533,248` bytes) | `b902d1a235cd58da7e4b32156f26c0e85ccf3e77c98aca66915a7175ee74b85c` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.0.0-stable.apk, .\SemesTune-2.5.0-x64-setup.exe, .\SemesTune-2.5.0-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.0.2-stable.apk, .\SemesTune-2.5.2-x64-setup.exe, .\SemesTune-2.5.2-portable.exe -Algorithm SHA256
 ```
 
 </details>
@@ -46,7 +46,7 @@ Get-FileHash .\SemesTune-v3.0.0-stable.apk, .\SemesTune-2.5.0-x64-setup.exe, .\S
 
 | Capability | Description |
 | :--- | :--- |
-| **High-Performance Streaming &amp; Local Audio** | Ad-free music, HD music videos, live internet radio, and local device audio (MP3, FLAC, AAC) with built-in 5-band equalizer, sub-bass boost, and spatial audio support. |
+| **High-Performance Streaming &amp; Local Audio** | Ad-free music, HD music videos, and local device audio (MP3, FLAC, AAC) with built-in 5-band equalizer, sub-bass boost, and spatial audio support. |
 | **Word-Synced Lyrics Pipeline** | Multi-source word-level and line-synced lyrics engine with instant in-app translation and romanization support. |
 | **Privacy-First Optional Google Sync** | Optionally sign in to sync your YouTube Music playlists, liked songs, library, and personalized Home feed — or listen completely signed out. |
 | **Hybrid History &amp; Listening Replay** | Chronological on-device playback log grouped by date, optional authenticated YouTube Music history tab, and yearly/monthly Replay insights. |
