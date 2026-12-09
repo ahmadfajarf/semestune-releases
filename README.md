@@ -5,9 +5,9 @@
 Minimalist, privacy-first cross-platform music, music video &amp; local audio player for Android &amp; Windows.
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Android APK v3.0.2-stable](https://img.shields.io/badge/Android%20APK-v3.0.2--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.0.2-stable/SemesTune-v3.0.2-stable.apk)
-[![Windows Installer v2.5.2](https://img.shields.io/badge/Windows%20Installer-v2.5.2-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.2/SemesTune-2.5.2-x64-setup.exe)
-[![Windows Portable v2.5.2](https://img.shields.io/badge/Windows%20Portable-v2.5.2-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.2/SemesTune-2.5.2-portable.exe)
+[![Android APK v3.0.3-stable](https://img.shields.io/badge/Android%20APK-v3.0.3--stable-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.0.3-stable/SemesTune-v3.0.3-stable.apk)
+[![Windows Installer v2.5.3](https://img.shields.io/badge/Windows%20Installer-v2.5.3-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.3/SemesTune-2.5.3-x64-setup.exe)
+[![Windows Portable v2.5.3](https://img.shields.io/badge/Windows%20Portable-v2.5.3-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.5.3/SemesTune-2.5.3-portable.exe)
 
 <br />
 
@@ -28,14 +28,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.0.2-stable.apk`) | `v3.0.2-stable` (`66`) | `7.36 MiB` (`7,718,457` bytes) | `6c40b6c6ed75b2f2829d90d0be070dc9768236f8d61271e16d3ed5fad9eb4973` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.5.2-x64-setup.exe`) | `v2.5.2` | `5.10 MiB` (`5,345,158` bytes) | `4ec033c468204dcca54a9da43300d3a9570e25be360fcba2104330ce7465ea2c` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.5.2-portable.exe`) | `v2.5.2` | `11.95 MiB` (`12,533,248` bytes) | `b902d1a235cd58da7e4b32156f26c0e85ccf3e77c98aca66915a7175ee74b85c` |
+| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.0.3-stable.apk`) | `v3.0.3-stable` (`67`) | `7.36 MiB` (`7,715,777` bytes) | `49ced15fd2f3d07663929fcab0ab52979a566f06509c95af6916acd113a93c48` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.5.3-x64-setup.exe`) | `v2.5.3` | `5.06 MiB` (`5,306,820` bytes) | `8e5017a7ec90292a528d30efb19d90f8a82ae6a4d637fd8d89423e591a73104f` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.5.3-portable.exe`) | `v2.5.3` | `11.83 MiB` (`12,407,296` bytes) | `41cf90f3c29b729db70c789891f158cb9e365b0a9faa97a5add761deff53242e` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.0.2-stable.apk, .\SemesTune-2.5.2-x64-setup.exe, .\SemesTune-2.5.2-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.0.3-stable.apk, .\SemesTune-2.5.3-x64-setup.exe, .\SemesTune-2.5.3-portable.exe -Algorithm SHA256
 ```
 
 </details>
