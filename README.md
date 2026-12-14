@@ -46,10 +46,11 @@ Get-FileHash .\SemesTune-v3.1.0-stable.apk, .\SemesTune-2.6.0-x64-setup.exe, .\S
 
 | Capability | Description |
 | :--- | :--- |
-| **High-Performance Streaming &amp; Local Audio** | Ad-free music, HD music videos, and local device audio (MP3, FLAC, AAC) with built-in 5-band equalizer, sub-bass boost, and spatial audio support. |
-| **Word-Synced Lyrics Pipeline** | Multi-source word-level and line-synced lyrics engine with instant in-app translation and romanization support. |
-| **Privacy-First Optional Google Sync** | Optionally sign in to sync your YouTube Music playlists, liked songs, library, and personalized Home feed — or listen completely signed out. |
-| **Hybrid History &amp; Listening Replay** | Chronological on-device playback log grouped by date, optional authenticated YouTube Music history tab, and yearly/monthly Replay insights. |
+| **High-Performance Streaming &amp; Audio Studio** | Ad-free music, HD music videos, and local audio (MP3, FLAC, AAC) powered by a 10-track sliding conveyor queue, built-in 5-band equalizer, Stereo Freeverb reverb (8 presets + 5 live sliders), sub-bass boost, and real-time loudness normalization. |
+| **Word-Synced Lyrics &amp; Share Studio** | 12-source word-level and line-synced lyrics pipeline (including SimpMusic &amp; Paxsenix) with unified in-app translation &amp; romanization, plus shareable `9:16` Full Story and Compact lyrics posters. |
+| **Desktop Dynamic Island (Windows)** | Native top-bezel flush Dynamic Island overlay with liquid-spring morphing, click-through canvas ergonomics, auto-fit track pill, live buoyant word-by-word karaoke, and full playback controls. |
+| **Replay 2.0 &amp; Hybrid History** | Editorial Glass Foil hero cards, 5-slide Cinematic Stories, unified leaderboards &amp; Listening Pattern Bento, `9:16` Recap Posters with Sound DNA, plus chronological device &amp; optional YTM playback history (including MV support). |
+| **Privacy-First Integrations &amp; Import Hub** | Optionally connect YouTube Music, Spotify (read-only), or Apple Music — or import public playlists via link and listen completely signed out. |
 | **Multi-Language Support (10 Locales)** | Native localization across English, Indonesian, Malay, Japanese, Korean, Chinese, Spanish, Portuguese, French, and German. |
 
 ---
@@ -57,7 +58,7 @@ Get-FileHash .\SemesTune-v3.1.0-stable.apk, .\SemesTune-2.6.0-x64-setup.exe, .\S
 ## Privacy &amp; Architecture
 
 - **Anonymous `/player` Streaming:** Audio and video stream resolution stays completely anonymous — session cookies and integration tokens are never attached to stream playback requests.
-- **On-Device Encrypted Tokens:** Optional Google session credentials and integration tokens are encrypted at rest on your device using Android KeyStore AES-256-GCM and never written to plaintext preferences.
+- **On-Device Encrypted Tokens:** Optional Google session credentials and integration tokens are encrypted at rest on-device using **Android KeyStore AES-256-GCM** (Android) and **local OS-protected encrypted vaults** (Windows Desktop) — never written to plaintext preferences.
 - **Zero Telemetry:** No analytics SDKs, ad networks, usage tracking, or background profiling.
 
 ---
@@ -78,3 +79,4 @@ SemesTune gratefully acknowledges the inspiration and open-source ecosystems beh
 - **[Metrolist](https://github.com/metrolistgroup/metrolist)**
 - **[BitChord](https://github.com/kushagrasinghx/BitChord)**
 - **[OpenTune](https://github.com/justshivv/Opentune)**
+- **[Mochy](https://github.com/realidkroo/Mochy-Music)**
