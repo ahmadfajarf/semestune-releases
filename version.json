@@ -9,7 +9,7 @@
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "SemesTune service is currently unavailable. Thank you for listening.",
   "downloadUrl": "https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.1.1/SemesTune-v3.1.1-stable.apk",
-  "releaseNotes": "SemesTune Android v3.1.1 fixes an issue where FullPlayer Track Title & Artist could desync and freeze on an older song after prolonged screen-off background playback across BitChord conveyor queue shifts; waking from screen-off and pressing Next/Previous now always reconcile pager and track metadata atomically.",
+  "releaseNotes": "SemesTune Android v3.1.1 fixes an issue where the song title and artist on the full player could freeze on a previous track after listening with the screen off, keeping cover art, title, lyrics, and playback progress cleanly in sync.",
   "desktopLatestVersion": "2.6.0",
   "desktopReleaseTag": "desktop-v2.6.0",
   "desktopSetupName": "SemesTune-2.6.0-x64-setup.exe",
@@ -20,5 +20,5 @@
   "desktopPortableSize": 12741120,
   "desktopPortableSha256": "5717496b8f14f5ccde218dc41e142f81639c6ace962d9cf411c4387c8613f695",
   "desktopPortableDownloadUrl": "https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.6.0/SemesTune-2.6.0-portable.exe",
-  "desktopReleaseNotes": "SemesTune Desktop v2.6.0 replaces the legacy mini-player with a top-bezel flush Dynamic Island featuring zero-blink Win32 click-through, liquid-spring morphing & word-by-word buoyant karaoke lyrics, adds Replay 2.0 & 9:16 Recap Poster, Stereo Freeverb Reverb & Loudness Normalization, BitChord 10-track conveyor queue with >100-track continuations & 0ms SWR cache, SimpMusic & Paxsenix lyrics, Apple Music sync, unified Import & Connect hub, and 60/120fps Moods & Genres scroll performance."
+  "desktopReleaseNotes": "SemesTune Desktop v2.6.0 replaces the old mini-player with a sleek top-screen Dynamic Island featuring live word-by-word lyrics and quick controls, adds Replay 2.0 with Stories and 9:16 Recap posters, customizable Reverb (8 presets + sliders) and Loudness Normalization, Apple Music import in a unified Import Hub, expanded word-synced lyrics, and smoother Explore scrolling."
 }
