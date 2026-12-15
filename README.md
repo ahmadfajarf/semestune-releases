@@ -5,9 +5,9 @@
 Minimalist, privacy-first cross-platform music, music video &amp; local audio player for Android &amp; Windows.
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Android APK v3.2.2](https://img.shields.io/badge/Android%20APK-v3.2.2-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.2.2/SemesTune-v3.2.2-stable.apk)
-[![Windows Installer v2.7.0](https://img.shields.io/badge/Windows%20Installer-v2.7.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.7.0/SemesTune-2.7.0-x64-setup.exe)
-[![Windows Portable v2.7.0](https://img.shields.io/badge/Windows%20Portable-v2.7.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.7.0/SemesTune-2.7.0-portable.exe)
+[![Android APK v3.3.0](https://img.shields.io/badge/Android%20APK-v3.3.0-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.0/SemesTune-v3.3.0-stable.apk)
+[![Windows Installer v2.8.0](https://img.shields.io/badge/Windows%20Installer-v2.8.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.0/SemesTune-2.8.0-x64-setup.exe)
+[![Windows Portable v2.8.0](https://img.shields.io/badge/Windows%20Portable-v2.8.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.0/SemesTune-2.8.0-portable.exe)
 
 <br />
 
@@ -28,14 +28,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.2.2-stable.apk`) | `v3.2.2` (`72`) | `8.88 MiB` (`9,309,561` bytes) | `8E822ED9CC245FFBE4F68B606FDFE5C0AEF841F9A940E74A299F502A37CAFB31` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.7.0-x64-setup.exe`) | `v2.7.0` | `5.22 MiB` (`5,472,162` bytes) | `fd3777dd0f914ae58b56865127885ca71693df3326622768736dae0acb883e3e` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.7.0-portable.exe`) | `v2.7.0` | `12.28 MiB` (`12,876,800` bytes) | `4e17e8df2732e0cab898d7665d1804940b0fb4b903106ac43f4a9d9cd6793a20` |
+| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.3.0-stable.apk`) | `v3.3.0` (`73`) | `8.89 MiB` (`9,326,109` bytes) | `8CDFFF161285373F833932016C29045CB9F43023836CFCA5A8EC7D04B2A00F47` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.8.0-x64-setup.exe`) | `v2.8.0` | `5.23 MiB` (`5,488,693` bytes) | `162C6E78C8C1DE38487455D0C9C788E5D0E1F6FE480DDDBE7CB89985F4E81DBB` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.8.0-portable.exe`) | `v2.8.0` | `12.33 MiB` (`12,928,512` bytes) | `EDA0A34A0F691B0E6A3693EA66DFBEB16926809553CBD058E339125F28212C5D` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.2.2-stable.apk, .\SemesTune-2.7.0-x64-setup.exe, .\SemesTune-2.7.0-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.3.0-stable.apk, .\SemesTune-2.8.0-x64-setup.exe, .\SemesTune-2.8.0-portable.exe -Algorithm SHA256
 ```
 
 </details>
@@ -46,12 +46,13 @@ Get-FileHash .\SemesTune-v3.2.2-stable.apk, .\SemesTune-2.7.0-x64-setup.exe, .\S
 
 | Capability | Description |
 | :--- | :--- |
-| **Consistent Audio &amp; Silent AI Filter** | Ad-free music, HD music videos, and local audio (MP3, FLAC, AAC) with studio-quality priority streaming, upgraded loudness normalization with stereo peak protection, 5-band EQ, customizable reverb (8 presets + sliders), and automatic background filtering of AI-generated spam tracks. |
-| **Unified Dynamic Themes &amp; Editorial Views** | Colors automatically adapt to every visited Artist, Album, and Playlist with full-bleed ambient headers, cohesive dark surfaces, individually clickable multi-artist links, dynamic Similar Artists, and full custom Artist shelf routing (`Live Sessions`, `Curated by ...`, `Appearances`). |
+| **Animated Album Covers &amp; Visual Stage** | Smooth, zero-flash moving album artwork in Full Player &amp; Fullscreen Stage with instant local loop caching, automatic pause/battery-aware behavior, and clean Settings controls (`Off / Wi-Fi Only / Always` on Android). |
+| **Solid Playback, Seekbar &amp; Consistent Audio** | Seamless ad-free music, HD videos, and local audio (MP3, FLAC, AAC) with rock-solid built-in speaker &amp; cold-launch seekbar timestamps, consistent loudness normalization with stereo peak protection, 5-band EQ, 8-preset reverb, and silent background filtering of AI-generated spam tracks. |
+| **Unified Dynamic Themes &amp; Editorial Views** | Colors automatically adapt to every visited Artist, Album, and Playlist with full-bleed ambient headers, cohesive dark surfaces, individually clickable multi-artist links, clean Artist New Releases &amp; Similar Artists rows, and full custom Artist shelf routing (`Live Sessions`, `Curated by ...`, `Appearances`). |
 | **Word-Synced Lyrics &amp; Share Studio** | Expanded multi-source word-level and line-synced lyrics prioritized for faster matches, unified in-app translation &amp; romanization, and shareable `9:16` Full Story and Compact lyrics posters. |
-| **Desktop Dynamic Island (Windows) &amp; Media Controls** | Native top-screen Dynamic Island overlay on Windows with live word-by-word lyrics and hover playback controls, paired with a smooth high-contrast Android media notification. |
-| **Auto-Curated Library, Replay 2.0 &amp; Backup v2** | Albums and Artists auto-curate from your listening, `Autoplay` toggle lives right inside the Up Next queue, Replay 2.0 Stories &amp; `9:16` Recap posters, and single-file cross-platform Backup &amp; Restore v2 across Playlists, Liked Songs, Downloads, History, and Replay. |
-| **Privacy-First Integrations &amp; 10 Languages** | Optionally connect YouTube Music, Spotify (read-only), or Apple Music, or listen signed out, with full localization across 10 languages. |
+| **Desktop Dynamic Island (Windows) &amp; Media Controls** | Native top-screen Dynamic Island overlay on Windows with live word-by-word lyrics and hover playback controls, paired with a smooth high-contrast Android media notification and uncluttered player bar. |
+| **Auto-Curated Library, Replay 2.0 &amp; Backup v2** | Albums and featuring Artists auto-curate with real artist profile portraits, `Autoplay` sits right inside Up Next, Replay 2.0 Stories &amp; `9:16` Recap posters, and single-file cross-platform Backup &amp; Restore v2 across Playlists, Liked Songs, Downloads, History, and Replay. |
+| **Privacy-First Integrations &amp; 10 Languages** | Optionally connect YouTube Music, Spotify (read-only), or external music libraries, or listen signed out, with full localization across 10 languages. |
 
 ---
 
