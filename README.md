@@ -5,9 +5,9 @@
 Minimalist, privacy-first cross-platform music, music video &amp; local audio player for Android &amp; Windows.
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Android APK v3.1.1](https://img.shields.io/badge/Android%20APK-v3.1.1-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.1.1/SemesTune-v3.1.1-stable.apk)
-[![Windows Installer v2.6.0](https://img.shields.io/badge/Windows%20Installer-v2.6.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.6.0/SemesTune-2.6.0-x64-setup.exe)
-[![Windows Portable v2.6.0](https://img.shields.io/badge/Windows%20Portable-v2.6.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.6.0/SemesTune-2.6.0-portable.exe)
+[![Android APK v3.2.1](https://img.shields.io/badge/Android%20APK-v3.2.1-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.2.1/SemesTune-v3.2.1-stable.apk)
+[![Windows Installer v2.7.0](https://img.shields.io/badge/Windows%20Installer-v2.7.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.7.0/SemesTune-2.7.0-x64-setup.exe)
+[![Windows Portable v2.7.0](https://img.shields.io/badge/Windows%20Portable-v2.7.0-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.7.0/SemesTune-2.7.0-portable.exe)
 
 <br />
 
@@ -28,14 +28,14 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-
 
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.1.1-stable.apk`) | `v3.1.1` (`70`) | `8.81 MiB` (`9,234,546` bytes) | `8222d2db70076509e3978a5cf69c9c8c91229e69ee8a168fa52036844633d511` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.6.0-x64-setup.exe`) | `v2.6.0` | `5.17 MiB` (`5,421,108` bytes) | `aec8b5be2c7cc2d8d8559fd84372d657a3d74e8280d5df5cff905e6ccd1c8480` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.6.0-portable.exe`) | `v2.6.0` | `12.15 MiB` (`12,741,120` bytes) | `5717496b8f14f5ccde218dc41e142f81639c6ace962d9cf411c4387c8613f695` |
+| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.2.1-stable.apk`) | `v3.2.1` (`71`) | `8.88 MiB` (`9,309,561` bytes) | `0ad7a8ce4a38a50e1eefbc1cd978677399ab49a0fa85e000bd298568f5fc50dd` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.7.0-x64-setup.exe`) | `v2.7.0` | `5.22 MiB` (`5,472,162` bytes) | `fd3777dd0f914ae58b56865127885ca71693df3326622768736dae0acb883e3e` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.7.0-portable.exe`) | `v2.7.0` | `12.28 MiB` (`12,876,800` bytes) | `4e17e8df2732e0cab898d7665d1804940b0fb4b903106ac43f4a9d9cd6793a20` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.1.1-stable.apk, .\SemesTune-2.6.0-x64-setup.exe, .\SemesTune-2.6.0-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.2.1-stable.apk, .\SemesTune-2.7.0-x64-setup.exe, .\SemesTune-2.7.0-portable.exe -Algorithm SHA256
 ```
 
 </details>
@@ -46,12 +46,12 @@ Get-FileHash .\SemesTune-v3.1.1-stable.apk, .\SemesTune-2.6.0-x64-setup.exe, .\S
 
 | Capability | Description |
 | :--- | :--- |
-| **High-Performance Streaming &amp; Audio Studio** | Ad-free music, HD music videos, and local audio (MP3, FLAC, AAC) with smart auto-queueing, a built-in 5-band equalizer, customizable reverb (8 presets + custom sliders), sub-bass boost, and real-time loudness normalization. |
-| **Word-Synced Lyrics &amp; Share Studio** | Expanded multi-source word-level and line-synced lyrics with unified in-app translation &amp; romanization, plus shareable `9:16` Full Story and Compact lyrics posters. |
-| **Desktop Dynamic Island (Windows)** | Native top-screen Dynamic Island overlay with smooth animations, unobtrusive hover controls, auto-fit track pill, live word-by-word lyrics, and quick playback controls. |
-| **Replay 2.0 &amp; Hybrid History** | Editorial Glass Foil hero cards, 5-slide Cinematic Stories, unified leaderboards &amp; Listening Pattern Bento, `9:16` Recap Posters with Sound DNA, plus chronological device &amp; optional YTM playback history (including MV support). |
-| **Privacy-First Integrations &amp; Import Hub** | Optionally connect YouTube Music, Spotify (read-only), or Apple Music — or import public playlists via link and listen completely signed out. |
-| **Multi-Language Support (10 Locales)** | Native localization across English, Indonesian, Malay, Japanese, Korean, Chinese, Spanish, Portuguese, French, and German. |
+| **Consistent Audio &amp; Silent AI Filter** | Ad-free music, HD music videos, and local audio (MP3, FLAC, AAC) with studio-quality priority streaming, upgraded loudness normalization with stereo peak protection, 5-band EQ, customizable reverb (8 presets + sliders), and automatic background filtering of AI-generated spam tracks. |
+| **Unified Dynamic Themes &amp; Editorial Views** | Colors automatically adapt to every visited Artist, Album, and Playlist with full-bleed ambient headers, cohesive dark surfaces, individually clickable multi-artist links, dynamic Similar Artists, and full custom Artist shelf routing (`Live Sessions`, `Curated by ...`, `Appearances`). |
+| **Word-Synced Lyrics &amp; Share Studio** | Expanded multi-source word-level and line-synced lyrics prioritized for faster matches, unified in-app translation &amp; romanization, and shareable `9:16` Full Story and Compact lyrics posters. |
+| **Desktop Dynamic Island (Windows) &amp; Media Controls** | Native top-screen Dynamic Island overlay on Windows with live word-by-word lyrics and hover playback controls, paired with a smooth high-contrast Android media notification. |
+| **Auto-Curated Library, Replay 2.0 &amp; Backup v2** | Albums and Artists auto-curate from your listening, `Autoplay` toggle lives right inside the Up Next queue, Replay 2.0 Stories &amp; `9:16` Recap posters, and single-file cross-platform Backup &amp; Restore v2 across Playlists, Liked Songs, Downloads, History, and Replay. |
+| **Privacy-First Integrations &amp; 10 Languages** | Optionally connect YouTube Music, Spotify (read-only), or Apple Music, or listen signed out, with full localization across 10 languages. |
 
 ---
 
