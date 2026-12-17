@@ -6,8 +6,8 @@ Minimalist, privacy-first cross-platform music, music video &amp; local audio pl
 
 [![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
 [![Android APK v3.3.3](https://img.shields.io/badge/Android%20APK-v3.3.3-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.3/SemesTune-v3.3.3-stable.apk)
-[![Windows Installer v2.8.1](https://img.shields.io/badge/Windows%20Installer-v2.8.1-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.1/SemesTune-2.8.1-x64-setup.exe)
-[![Windows Portable v2.8.1](https://img.shields.io/badge/Windows%20Portable-v2.8.1-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.1/SemesTune-2.8.1-portable.exe)
+[![Windows Installer v2.8.2](https://img.shields.io/badge/Windows%20Installer-v2.8.2-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.2/SemesTune-2.8.2-x64-setup.exe)
+[![Windows Portable v2.8.2](https://img.shields.io/badge/Windows%20Portable-v2.8.2-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.2/SemesTune-2.8.2-portable.exe)
 
 <br />
 
@@ -29,13 +29,13 @@ Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-
 | Platform | Package | Version | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
 | **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.3.3-stable.apk`) | `v3.3.3` (`76`) | `8.93 MiB` (`9,358,877` bytes) | `BE0A1FE722FBE925BC86AA5CBB9D20C21492C56199C169C6CB2F37101329AD68` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.8.1-x64-setup.exe`) | `v2.8.1` | `5.23 MiB` (`5,489,268` bytes) | `43967D17CF14437346769C7CFDC49D65546FFFC90D415560DAF436F7C1E548E1` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.8.1-portable.exe`) | `v2.8.1` | `12.33 MiB` (`12,930,560` bytes) | `EBBFBF6AB851D33E95D24ADBA0E27754A8E552672670000701E30C8961ABC830` |
+| **Windows (`x64`)** | Setup Installer (`SemesTune-2.8.2-x64-setup.exe`) | `v2.8.2` | `5.26 MiB` (`5,520,664` bytes) | `193E3EA264B3B8B67D6508F39C8158462D3347430EFAA2A1D7F14D0FBAEF8882` |
+| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.8.2-portable.exe`) | `v2.8.2` | `12.39 MiB` (`12,996,096` bytes) | `84C811B19070B94E15F1E00D15E13F5CD11265826DFD673BDB4E5D1EAE620AA2` |
 
 Verify on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.3.3-stable.apk, .\SemesTune-2.8.1-x64-setup.exe, .\SemesTune-2.8.1-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.3.3-stable.apk, .\SemesTune-2.8.2-x64-setup.exe, .\SemesTune-2.8.2-portable.exe -Algorithm SHA256
 ```
 
 </details>
