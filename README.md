@@ -4,7 +4,7 @@
 
 A fast, ad-free music and music video player for Android and Windows, built to keep your library private and out of the way.
 
-[![Android v3.3.5](https://img.shields.io/badge/Android-v3.3.5-22C55E?style=flat-square&logo=android&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.5/SemesTune-v3.3.5-stable.apk)
+[![Android v3.3.6](https://img.shields.io/badge/Android-v3.3.6-22C55E?style=flat-square&logo=android&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)
 [![Windows v2.8.4](https://img.shields.io/badge/Windows-v2.8.4-0078D4?style=flat-square&logo=windows11&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.4)
 [![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=flat-square&logo=gnu&logoColor=white&labelColor=111317)](./LICENSE)
 [![Website](https://img.shields.io/badge/Website-semestune--web.pages.dev-18181B?style=flat-square&labelColor=111317)](https://semestune-web.pages.dev)
@@ -25,7 +25,7 @@ A fast, ad-free music and music video player for Android and Windows, built to k
 
 | Platform | Version | Download |
 | :--- | :--- | :--- |
-| **Android** (`8.0+`) | `v3.3.5` (`78`) | **[Download APK (9.49 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.5/SemesTune-v3.3.5-stable.apk)** (`SemesTune-v3.3.5-stable.apk`) |
+| **Android** (`8.0+`) | `v3.3.6` (`79`) | **[Download APK (9.54 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)** (`SemesTune-v3.3.6-stable.apk`) |
 | **Windows** (`10/11 x64`) | `v2.8.4` | **[Portable .exe (13.30 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe)** · **[Setup Installer (5.58 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe)** |
 
 <details>
@@ -35,14 +35,14 @@ A fast, ad-free music and music video player for Android and Windows, built to k
 
 | File | Version | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `SemesTune-v3.3.5-stable.apk` | `v3.3.5` (`78`) | `9,949,853` bytes (`9.49 MiB`) | `EAD7DA9EDFF38EF7755482733965DF5861735FB9CF8A48E119577D7142E0BE9D` |
+| `SemesTune-v3.3.6-stable.apk` | `v3.3.6` (`79`) | `9,999,005` bytes (`9.54 MiB`) | `19474D45448A97141BD957F2E88AD0D6D41455612448A2BC172867A4F8127D2C` |
 | `SemesTune-2.8.4-portable.exe` | `v2.8.4` | `13,942,784` bytes (`13.30 MiB`) | `DE814C70A9CCACE69F3F4153F946BE244C94DBE45401969DB8B24194186AB855` |
 | `SemesTune-2.8.4-x64-setup.exe` | `v2.8.4` | `5,849,791` bytes (`5.58 MiB`) | `58C2253EE5CDD1443A7F5A3F5641998B46EB78AA7BDDBBFA43101745FBA3FE12` |
 
 Verify downloaded files on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.3.5-stable.apk, .\SemesTune-2.8.4-portable.exe, .\SemesTune-2.8.4-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.3.6-stable.apk, .\SemesTune-2.8.4-portable.exe, .\SemesTune-2.8.4-x64-setup.exe -Algorithm SHA256
 ```
 
 </details>
@@ -62,7 +62,7 @@ Get-FileHash .\SemesTune-v3.3.5-stable.apk, .\SemesTune-2.8.4-portable.exe, .\Se
 ## Quick Start & Install Tips
 
 ### Android
-1. Download `SemesTune-v3.3.5-stable.apk` from the table above.
+1. Download `SemesTune-v3.3.6-stable.apk` from the table above.
 2. If prompted, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install** and open SemesTune. No account is needed to start listening.
 
