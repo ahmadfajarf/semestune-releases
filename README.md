@@ -2,84 +2,82 @@
 
 # SemesTune
 
-Minimalist, privacy-first cross-platform music, music video &amp; local audio player for Android &amp; Windows.
+A fast, ad-free music and music video player for Android and Windows, built to keep your library private and out of the way.
 
-[![GPL-3.0 License](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=for-the-badge&logo=gnu&logoColor=white&labelColor=000000)](./LICENSE)
-[![Android APK v3.3.4](https://img.shields.io/badge/Android%20APK-v3.3.4-16A34A?style=for-the-badge&logo=android&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.4/SemesTune-v3.3.4-stable.apk)
-[![Windows Installer v2.8.3](https://img.shields.io/badge/Windows%20Installer-v2.8.3-0078D4?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.3/SemesTune-2.8.3-x64-setup.exe)
-[![Windows Portable v2.8.3](https://img.shields.io/badge/Windows%20Portable-v2.8.3-6366F1?style=for-the-badge&logo=windows11&logoColor=white&labelColor=000000)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.3/SemesTune-2.8.3-portable.exe)
+[![Android v3.3.4](https://img.shields.io/badge/Android-v3.3.4-22C55E?style=flat-square&logo=android&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.4/SemesTune-v3.3.4-stable.apk)
+[![Windows v2.8.3](https://img.shields.io/badge/Windows-v2.8.3-0078D4?style=flat-square&logo=windows11&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.3)
+[![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=flat-square&logo=gnu&logoColor=white&labelColor=111317)](./LICENSE)
+[![Website](https://img.shields.io/badge/Website-semestune--web.pages.dev-18181B?style=flat-square&labelColor=111317)](https://semestune-web.pages.dev)
 
 <br />
 
-<img src="./assets/semestune-showcase.png" alt="SemesTune across Windows &amp; Android" width="100%" />
+**[Website](https://semestune-web.pages.dev)** · **[Latest Releases](https://github.com/ahmadfajarf/semestune-releases/releases/latest)** · **[Changelog](https://semestune-web.pages.dev/changelog)** · **[Privacy Policy](https://semestune-web.pages.dev/privacy)**
+
+<br />
+
+<img src="./assets/semestune-showcase.png" alt="SemesTune player, synced lyrics, and artist screens on Android" width="100%" />
 
 </div>
 
-<div align="center">
+---
 
-Browse [All Releases &amp; Changelogs](https://github.com/ahmadfajarf/semestune-releases/releases)
+## Download
 
-</div>
+| Platform | Version | Download |
+| :--- | :--- | :--- |
+| **Android** (`8.0+`) | `v3.3.4` (`77`) | **[Download APK (9.46 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.4/SemesTune-v3.3.4-stable.apk)** (`SemesTune-v3.3.4-stable.apk`) |
+| **Windows** (`10/11 x64`) | `v2.8.3` | **[Portable .exe (13.29 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.3/SemesTune-2.8.3-portable.exe)** · **[Setup Installer (5.57 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.3/SemesTune-2.8.3-x64-setup.exe)** |
 
 <details>
-<summary><strong>SHA-256 Checksums &amp; File Sizes</strong></summary>
+<summary><strong>SHA-256 Checksums &amp; Verification</strong></summary>
 
 <br />
 
-| Platform | Package | Version | File Size | SHA-256 Checksum |
-| :--- | :--- | :--- | :--- | :--- |
-| **Android (`Android 8.0+`)** | Signed APK (`SemesTune-v3.3.4-stable.apk`) | `v3.3.4` (`77`) | `9.46 MiB` (`9,916,689` bytes) | `8BAA31AAC305B2D0ECB972AB84AB8A85ABDB436A924701EA0824478B5E891F2F` |
-| **Windows (`x64`)** | Setup Installer (`SemesTune-2.8.3-x64-setup.exe`) | `v2.8.3` | `5.57 MiB` (`5,843,053` bytes) | `882107F01C0D40369837C90EA167C6134C77F37B93DAF6A70DC647A0EA2C43D0` |
-| **Windows (`x64`)** | Standalone Portable (`SemesTune-2.8.3-portable.exe`) | `v2.8.3` | `13.29 MiB` (`13,932,544` bytes) | `F78C173D4F7DCE1FD6C2C715D22447AAF611EDDE914631825C76DDF5585833C2` |
+| File | Version | Exact Size | SHA-256 Checksum |
+| :--- | :--- | :--- | :--- |
+| `SemesTune-v3.3.4-stable.apk` | `v3.3.4` (`77`) | `9,916,689` bytes (`9.46 MiB`) | `8BAA31AAC305B2D0ECB972AB84AB8A85ABDB436A924701EA0824478B5E891F2F` |
+| `SemesTune-2.8.3-portable.exe` | `v2.8.3` | `13,932,544` bytes (`13.29 MiB`) | `F78C173D4F7DCE1FD6C2C715D22447AAF611EDDE914631825C76DDF5585833C2` |
+| `SemesTune-2.8.3-x64-setup.exe` | `v2.8.3` | `5,843,053` bytes (`5.57 MiB`) | `882107F01C0D40369837C90EA167C6134C77F37B93DAF6A70DC647A0EA2C43D0` |
 
-Verify on Windows (PowerShell):
+Verify downloaded files on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.3.4-stable.apk, .\SemesTune-2.8.3-x64-setup.exe, .\SemesTune-2.8.3-portable.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.3.4-stable.apk, .\SemesTune-2.8.3-portable.exe, .\SemesTune-2.8.3-x64-setup.exe -Algorithm SHA256
 ```
 
 </details>
 
 ---
 
-## Highlights
+## What Makes SemesTune Nice to Use
 
-| Capability | Description |
-| :--- | :--- |
-| **SemesTune Connect (E2EE Local Wi-Fi)** | End-to-end encrypted (`P-256` + `AES-256-GCM`) local Wi-Fi remote control &amp; 1-tap playback handoff between Android and Windows Desktop with 6-digit SAS verification, zero-permission QR pairing, and clean unpair signaling. |
-| **Google Drive Auto-Backup (`appDataFolder`)** | Optional cross-device library backup &amp; restore (`Library → Backup`, `Off / Daily / Weekly / Monthly`) stored privately in Google Drive's hidden `appDataFolder` (`drive.appdata` scope only — never accesses other Drive files). |
-| **Animated Album Covers &amp; Visual Stage** | Smooth, zero-flash moving album artwork in Full Player &amp; Fullscreen Stage with instant local loop caching, automatic pause/battery-aware behavior, and clean Settings controls (`Off / Wi-Fi Only / Always` on Android). |
-| **Solid Playback, Seamless Audio/MV Switching &amp; Crisper Streaming** | Faster Up Next queue lookahead, uncropped Music Video framing, reliable Recents swipe-kill playback stop on Android, timestamp-synced Audio-to-MV switching, opt-in Loudness Normalization, 5-band EQ, and 8-preset reverb. |
-| **Dynamic Guest Home, Explore &amp; Editorial Views** | Dynamic Guest Home discovery, full-width responsive feeds, smooth high-refresh scrolling across Search &amp; Explore, adaptive colors for Artist/Album/Playlist views, and individually clickable multi-artist links. |
-| **Word-Synced Lyrics (14 Providers) &amp; Share Studio** | 14 lyrics providers including **NetEase** and **Genius**, default-on Romanized lyrics with instant Latin track bypass, sharper word-by-word sync, clean static MV lyrics, unified translation, and shareable `9:16` lyrics posters. |
-| **Desktop Dynamic Island (Windows) &amp; Media Controls** | Seamless auto-minimize top-screen Dynamic Island notch on Windows with dynamic-width synced lyrics and hover controls, dead-center `PlayerBar` with vertical volume popover, and instant startup. |
-| **Auto-Curated Library, Replay 2.0 &amp; Backup v2** | Albums and featuring Artists auto-curate with real artist profile portraits, `Autoplay` sits right inside Up Next, Replay 2.0 Stories &amp; `9:16` Recap posters, and single-file cross-platform Backup &amp; Restore v2 across Playlists, Liked Songs, Downloads, History, and Replay. |
-| **Privacy-First Integrations &amp; 10 Languages** | Optionally connect YouTube Music, Spotify (read-only), or external music libraries, or listen signed out, with full localization across 10 languages. |
+- **Audio & MV switching with synced lyrics:** Switch between studio audio and official music videos while keeping your timestamp, with word-synced lyrics from 14 providers (including NetEase and Genius), translation, and romanization.
+- **Lightweight & battery-friendly:** Built natively in Kotlin + Jetpack Compose (~9.5 MB APK) and Rust + Tauri (~5.6 MB Setup / ~13.3 MB Portable), with adaptive LTPO refresh, native QuickJS, and idle throttling.
+- **Optional E2EE SemesTune Connect:** Pair your phone and PC over local Wi-Fi for remote playback control and 1-tap handoff (`P-256` + `AES-256-GCM`, 6-digit SAS verification, zero-permission QR pairing).
+- **Local-first library + private Google Drive backup:** Works with zero account and zero telemetry. If you opt in under `Library > Backup`, backups go only to your private hidden `appDataFolder` (`drive.appdata` scope only; never accesses other Drive files or uploads passwords/cookies).
+- **10 languages & offline downloads:** Full localization across English, Indonesian, Malay, Japanese, Korean, Chinese, Spanish, Portuguese, French, and German, plus offline listening and Dynamic Island controls on Windows.
 
 ---
 
-## Privacy &amp; Architecture
+## Quick Start & Install Tips
 
-- **Anonymous `/player` Streaming:** Audio and video stream resolution stays completely anonymous — session cookies and integration tokens are never attached to stream playback requests.
-- **On-Device Encrypted Tokens:** Optional Google session credentials and integration tokens are encrypted at rest on-device using **Android KeyStore AES-256-GCM** (Android) and **local OS-protected encrypted vaults** (Windows Desktop) — never written to plaintext preferences.
-- **Zero Telemetry:** No analytics SDKs, ad networks, usage tracking, or background profiling.
+### Android
+1. Download `SemesTune-v3.3.4-stable.apk` from the table above.
+2. If prompted, allow **Install unknown apps** for your browser or file manager.
+3. Tap **Install** and open SemesTune. No account is needed to start listening.
 
----
-
-## License
-
-SemesTune is distributed as free and open software under the **GNU General Public License v3.0 (GPL-3.0)**.
-You are free to use, study, share, and modify this software under the terms of the [LICENSE](./LICENSE).
-
-> *Disclaimer: SemesTune is an independent open-distribution project and is not affiliated with, endorsed by, or officially connected to Google LLC, YouTube, or YouTube Music. All media content, metadata, artwork, and lyrics remain the property of their respective copyright holders.*
+### Windows (`10/11 x64`)
+1. Choose **Portable `.exe`** to run straight from any folder with no install, or **Setup Installer** if you want Start Menu shortcuts.
+2. Because this is an unsigned open-source build, Windows SmartScreen may show a warning on first launch. Click **More info**, then **Run anyway**.
 
 ---
 
-## Credits &amp; Acknowledgements
+## Privacy, License & Credits
 
-SemesTune gratefully acknowledges the inspiration and open-source ecosystems behind these projects:
+SemesTune resolves audio and video streams anonymously (session cookies and tokens are never attached to playback requests), stores optional credentials in platform-encrypted local storage (`Android KeyStore AES-256-GCM` on Android, OS-protected local storage on Windows), and includes zero ads or analytics. Read the full [Privacy Policy](https://semestune-web.pages.dev/privacy) for details on Google Drive `appDataFolder` backup and Google API Limited Use compliance.
 
-- **[Metrolist](https://github.com/metrolistgroup/metrolist)**
-- **[BitChord](https://github.com/kushagrasinghx/BitChord)**
-- **[OpenTune](https://github.com/justshivv/Opentune)**
-- **[Mochy](https://github.com/realidkroo/Mochy-Music)**
+Licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](./LICENSE) for details.
+
+> *SemesTune is an independent open-source project and is not affiliated with, endorsed by, or connected to Google LLC, YouTube, or YouTube Music. All media content, metadata, artwork, and lyrics belong to their respective copyright holders.*
+
+Credits & inspiration: **[Metrolist](https://github.com/metrolistgroup/metrolist)** · **[BitChord](https://github.com/kushagrasinghx/BitChord)** · **[OpenTune](https://github.com/justshivv/Opentune)** · **[Mochy](https://github.com/realidkroo/Mochy-Music)**
