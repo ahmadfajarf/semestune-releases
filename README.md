@@ -2,10 +2,12 @@
 
 # SemesTune
 
-A fast, ad-free music and music video player for Android and Windows, built to keep your library private and out of the way.
+A fast, ad-free music and music video player for Android, Windows, macOS, and Linux, built to keep your library private and out of the way.
 
 [![Android v3.3.6](https://img.shields.io/badge/Android-v3.3.6-22C55E?style=flat-square&logo=android&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)
 [![Windows v2.8.4](https://img.shields.io/badge/Windows-v2.8.4-0078D4?style=flat-square&logo=windows11&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.4)
+[![macOS v2.8.4](https://img.shields.io/badge/macOS-v2.8.4-000000?style=flat-square&logo=apple&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg)
+[![Linux v2.8.4](https://img.shields.io/badge/Linux-v2.8.4-FCC624?style=flat-square&logo=linux&logoColor=black&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.4)
 [![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=flat-square&logo=gnu&logoColor=white&labelColor=111317)](./LICENSE)
 [![Website](https://img.shields.io/badge/Website-semestune--web.pages.dev-18181B?style=flat-square&labelColor=111317)](https://semestune-web.pages.dev)
 
@@ -27,6 +29,8 @@ A fast, ad-free music and music video player for Android and Windows, built to k
 | :--- | :--- | :--- |
 | **Android** (`8.0+`) | `v3.3.6` (`79`) | **[Download APK (9.54 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)** (`SemesTune-v3.3.6-stable.apk`) |
 | **Windows** (`10/11 x64`) | `v2.8.4` | **[Portable .exe (13.30 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe)** · **[Setup Installer (5.58 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe)** |
+| **macOS** (`Universal`) | `v2.8.4` | **[Download .dmg (14.37 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg)** (`Apple Silicon & Intel`) |
+| **Linux** (`x64`) | `v2.8.4` | **[Debian .deb (8.08 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.deb)** · **[AppImage (82.71 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.AppImage)** |
 
 <details>
 <summary><strong>SHA-256 Checksums &amp; Verification</strong></summary>
@@ -38,11 +42,21 @@ A fast, ad-free music and music video player for Android and Windows, built to k
 | `SemesTune-v3.3.6-stable.apk` | `v3.3.6` (`79`) | `9,999,005` bytes (`9.54 MiB`) | `19474D45448A97141BD957F2E88AD0D6D41455612448A2BC172867A4F8127D2C` |
 | `SemesTune-2.8.4-portable.exe` | `v2.8.4` | `13,942,784` bytes (`13.30 MiB`) | `DE814C70A9CCACE69F3F4153F946BE244C94DBE45401969DB8B24194186AB855` |
 | `SemesTune-2.8.4-x64-setup.exe` | `v2.8.4` | `5,849,791` bytes (`5.58 MiB`) | `58C2253EE5CDD1443A7F5A3F5641998B46EB78AA7BDDBBFA43101745FBA3FE12` |
+| `SemesTune_2.8.4_universal.dmg` | `v2.8.4` | `15,070,330` bytes (`14.37 MiB`) | `512856206CE9A87DA349FD5C1171BF548E566ED6D2A1D7E117285CDB8BFA93B0` |
+| `SemesTune_2.8.4_amd64.deb` | `v2.8.4` | `8,472,314` bytes (`8.08 MiB`) | `BAC8038FFB8C968403D52EB3CF75D1900B4E2923D7CE04E5C11160ABD806584E` |
+| `SemesTune_2.8.4_amd64.AppImage` | `v2.8.4` | `86,727,160` bytes (`82.71 MiB`) | `D3C47683C0B7C7926EE7858166980CD5881CDF00248601B3C00FFE772C9E1EDC` |
 
 Verify downloaded files on Windows (PowerShell):
 
 ```powershell
 Get-FileHash .\SemesTune-v3.3.6-stable.apk, .\SemesTune-2.8.4-portable.exe, .\SemesTune-2.8.4-x64-setup.exe -Algorithm SHA256
+```
+
+Verify on macOS / Linux:
+
+```bash
+shasum -a 256 SemesTune_2.8.4_universal.dmg
+sha256sum SemesTune_2.8.4_amd64.deb SemesTune_2.8.4_amd64.AppImage
 ```
 
 </details>
@@ -69,6 +83,21 @@ Get-FileHash .\SemesTune-v3.3.6-stable.apk, .\SemesTune-2.8.4-portable.exe, .\Se
 ### Windows (`10/11 x64`)
 1. Choose **Portable `.exe`** to run straight from any folder with no install, or **Setup Installer** if you want Start Menu shortcuts.
 2. Because this is an unsigned open-source build, Windows SmartScreen may show a warning on first launch. Click **More info**, then **Run anyway**.
+
+### macOS (`Universal - Apple Silicon & Intel`)
+1. Open `SemesTune_2.8.4_universal.dmg` and drag **SemesTune** into **Applications**.
+2. Because this open-source build is unsigned, if macOS reports *"App is damaged and can't be opened"*, run this once in Terminal:
+   ```bash
+   xattr -cr /Applications/SemesTune.app
+   ```
+
+### Linux (`x64`)
+1. On Debian, Ubuntu, or Linux Mint, install `SemesTune_2.8.4_amd64.deb` (`sudo apt install ./SemesTune_2.8.4_amd64.deb`).
+2. For the portable AppImage, mark it executable before launching:
+   ```bash
+   chmod +x SemesTune_2.8.4_amd64.AppImage
+   ./SemesTune_2.8.4_amd64.AppImage
+   ```
 
 ---
 
