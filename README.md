@@ -23,14 +23,39 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 
 ---
 
-## Download
+<div align="center">
 
-| Platform | Version | Download |
-| :--- | :--- | :--- |
-| <img alt="Android" src="assets/icons/android.svg" width="18" height="18" align="absmiddle">&nbsp; **Android** 8.0+ | `v3.3.6` (`79`) | **[Download APK (9.54 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)** · `SemesTune-v3.3.6-stable.apk` |
-| <img alt="Windows" src="assets/icons/windows.svg" width="18" height="18" align="absmiddle">&nbsp; **Windows** 10/11 x64 | `v2.8.4` | **[Portable .exe (13.30 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe)** · **[Setup Installer (5.58 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe)** |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/macos-dark.svg"><img alt="macOS" src="assets/icons/macos-light.svg" width="18" height="18" align="absmiddle"></picture>&nbsp; **macOS** Universal | `v2.8.4` | **[Download .dmg (14.37 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg)** · Apple Silicon & Intel |
-| <img alt="Linux" src="assets/icons/linux.svg" width="18" height="18" align="absmiddle">&nbsp; **Linux** x64 | `v2.8.4` | **[Debian .deb (8.08 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.deb)** · **[AppImage (82.71 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.AppImage)** |
+<h2>Download</h2>
+
+<p>Setup guides: <a href="#android-setup">Android</a> · <a href="#windows-setup">Windows</a> · <a href="#macos-setup">macOS</a> · <a href="#linux-setup">Linux</a></p>
+
+<h3>Android</h3>
+<p>Android 8.0+ · <code>v3.3.6</code> (<code>79</code>) · 9.54 MB · Universal signed APK</p>
+<p>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/android-apk-dark.svg"><img alt="Download Android APK" src="assets/badges/android-apk-light.svg" width="256"></picture></a>
+</p>
+
+<h3>Windows</h3>
+<p>Windows 10/11 x64 · <code>v2.8.4</code> · Portable (13.30 MB) &amp; Setup Installer (5.58 MB)</p>
+<p>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-portable-dark.svg"><img alt="Download Windows Portable EXE" src="assets/badges/windows-portable-light.svg" width="256"></picture></a>&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-setup-dark.svg"><img alt="Download Windows Setup Installer EXE" src="assets/badges/windows-setup-light.svg" width="256"></picture></a>
+</p>
+
+<h3>macOS</h3>
+<p>Apple Silicon &amp; Intel (Universal) · <code>v2.8.4</code> · 14.37 MB</p>
+<p>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/macos-dmg-dark.svg"><img alt="Download macOS Universal DMG" src="assets/badges/macos-dmg-light.svg" width="256"></picture></a>
+</p>
+
+<h3>Linux</h3>
+<p>Linux x64 · <code>v2.8.4</code> · Debian/Ubuntu .deb (8.08 MB) &amp; Portable AppImage (82.71 MB)</p>
+<p>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.deb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-deb-dark.svg"><img alt="Download Linux Debian DEB" src="assets/badges/linux-deb-light.svg" width="256"></picture></a>&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-appimage-dark.svg"><img alt="Download Linux Portable AppImage" src="assets/badges/linux-appimage-light.svg" width="256"></picture></a>
+</p>
+
+</div>
+
+<br />
 
 <details>
 <summary><strong>SHA-256 Checksums &amp; Verification</strong></summary>
@@ -75,14 +100,20 @@ sha256sum SemesTune_2.8.4_amd64.deb SemesTune_2.8.4_amd64.AppImage
 
 ## Quick Start & Install Tips
 
+<a id="android-setup"></a>
+
 ### Android
 1. Download `SemesTune-v3.3.6-stable.apk` from the table above.
 2. If prompted, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install** and open SemesTune. No account is needed to start listening.
 
+<a id="windows-setup"></a>
+
 ### Windows (`10/11 x64`)
 1. Choose **Portable `.exe`** to run straight from any folder with no install, or **Setup Installer** if you want Start Menu shortcuts.
 2. Because this is an unsigned open-source build, Windows SmartScreen may show a warning on first launch. Click **More info**, then **Run anyway**.
+
+<a id="macos-setup"></a>
 
 ### macOS (`Universal - Apple Silicon & Intel`)
 1. Open `SemesTune_2.8.4_universal.dmg` and drag **SemesTune** into **Applications**.
@@ -90,6 +121,8 @@ sha256sum SemesTune_2.8.4_amd64.deb SemesTune_2.8.4_amd64.AppImage
    ```bash
    xattr -cr /Applications/SemesTune.app
    ```
+
+<a id="linux-setup"></a>
 
 ### Linux (`x64`)
 1. On Debian, Ubuntu, or Linux Mint, install `SemesTune_2.8.4_amd64.deb` (`sudo apt install ./SemesTune_2.8.4_amd64.deb`).
