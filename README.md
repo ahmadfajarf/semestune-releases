@@ -27,10 +27,10 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 
 | Platform | Version | Download |
 | :--- | :--- | :--- |
-| **Android** (`8.0+`) | `v3.3.6` (`79`) | **[Download APK (9.54 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)** (`SemesTune-v3.3.6-stable.apk`) |
-| **Windows** (`10/11 x64`) | `v2.8.4` | **[Portable .exe (13.30 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe)** · **[Setup Installer (5.58 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe)** |
-| **macOS** (`Universal`) | `v2.8.4` | **[Download .dmg (14.37 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg)** (`Apple Silicon & Intel`) |
-| **Linux** (`x64`) | `v2.8.4` | **[Debian .deb (8.08 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.deb)** · **[AppImage (82.71 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.AppImage)** |
+| <img alt="Android" src="assets/icons/android.svg" width="18" height="18" align="absmiddle">&nbsp; **Android** 8.0+ | `v3.3.6` (`79`) | **[Download APK (9.54 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.6/SemesTune-v3.3.6-stable.apk)** · `SemesTune-v3.3.6-stable.apk` |
+| <img alt="Windows" src="assets/icons/windows.svg" width="18" height="18" align="absmiddle">&nbsp; **Windows** 10/11 x64 | `v2.8.4` | **[Portable .exe (13.30 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-portable.exe)** · **[Setup Installer (5.58 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune-2.8.4-x64-setup.exe)** |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/macos-dark.svg"><img alt="macOS" src="assets/icons/macos-light.svg" width="18" height="18" align="absmiddle"></picture>&nbsp; **macOS** Universal | `v2.8.4` | **[Download .dmg (14.37 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_universal.dmg)** · Apple Silicon & Intel |
+| <img alt="Linux" src="assets/icons/linux.svg" width="18" height="18" align="absmiddle">&nbsp; **Linux** x64 | `v2.8.4` | **[Debian .deb (8.08 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.deb)** · **[AppImage (82.71 MB)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.4/SemesTune_2.8.4_amd64.AppImage)** |
 
 <details>
 <summary><strong>SHA-256 Checksums &amp; Verification</strong></summary>

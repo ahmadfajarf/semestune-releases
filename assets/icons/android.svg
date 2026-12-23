@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Android">
+  <g fill="none" stroke="#3DDC84" stroke-width="1.8" stroke-linecap="round">
+    <line x1="7.5" y1="10.8" x2="4.8" y2="6.1" />
+    <line x1="16.5" y1="10.8" x2="19.2" y2="6.1" />
+  </g>
+  <path fill="#3DDC84" fill-rule="evenodd" d="M2.5 18a9.5 9.5 0 0 1 19 0zM7.7 12.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm8.6 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z" />
+</svg>
