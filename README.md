@@ -4,12 +4,11 @@
 
 A fast, ad-free music and music video player for Android, Windows, macOS, and Linux, built to keep your library private and out of the way.
 
-[![Android v3.3.9](https://img.shields.io/badge/Android-v3.3.9-22C55E?style=flat-square&logo=android&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.9/SemesTune-v3.3.9-stable.apk)
-[![Windows v2.8.8](https://img.shields.io/badge/Windows-v2.8.8-0078D4?style=flat-square&logo=windows11&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.8)
-[![macOS v2.8.8](https://img.shields.io/badge/macOS-v2.8.8-000000?style=flat-square&logo=apple&logoColor=white&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_universal.dmg)
-[![Linux v2.8.8](https://img.shields.io/badge/Linux-v2.8.8-FCC624?style=flat-square&logo=linux&logoColor=black&labelColor=111317)](https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.8)
-[![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-2563EB?style=flat-square&logo=gnu&logoColor=white&labelColor=111317)](./LICENSE)
-[![Website](https://img.shields.io/badge/Website-semestune--web.pages.dev-18181B?style=flat-square&labelColor=111317)](https://semestune-web.pages.dev)
+<p>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.9/SemesTune-v3.3.9-stable.apk"><img alt="Android v3.3.9" src="https://img.shields.io/badge/Android-v3.3.9-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.8"><img alt="Windows v2.8.8" src="https://img.shields.io/badge/Windows-v2.8.8-0078D6?style=flat-square&logo=windows11&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_universal.dmg"><img alt="macOS v2.8.8" src="https://img.shields.io/badge/macOS-v2.8.8-52525b?style=flat-square&logo=apple&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.8"><img alt="Linux v2.8.8" src="https://img.shields.io/badge/Linux-v2.8.8-F59E0B?style=flat-square&logo=linux&logoColor=white&labelColor=18181b" /></a>
+<br />
+<a href="./LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-3B82F6?style=flat-square&logo=gnu&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://semestune-web.pages.dev"><img alt="Website semestune-web.pages.dev" src="https://img.shields.io/badge/Website-semestune--web.pages.dev-10B981?style=flat-square&logo=cloudflarepages&logoColor=white&labelColor=18181b" /></a>
+</p>
 
 <br />
 
@@ -38,7 +37,7 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 <h3>Windows</h3>
 <p>Windows 10/11 x64 · <code>v2.8.8</code> · Portable (13.38 MB) &amp; Setup Installer (5.61 MB)</p>
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune-2.8.8-portable.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-portable-dark.svg"><img alt="Download Windows Portable EXE" src="assets/badges/windows-portable-light.svg" width="256"></picture></a>&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune-2.8.8-x64-setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-setup-dark.svg"><img alt="Download Windows Setup Installer EXE" src="assets/badges/windows-setup-light.svg" width="256"></picture></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune-2.8.8-portable.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-portable-dark.svg"><img alt="Download Windows Portable EXE" src="assets/badges/windows-portable-light.svg" width="256"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune-2.8.8-x64-setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/windows-setup-dark.svg"><img alt="Download Windows Setup Installer EXE" src="assets/badges/windows-setup-light.svg" width="256"></picture></a>
 </p>
 
 <h3>macOS</h3>
@@ -50,7 +49,7 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 <h3>Linux</h3>
 <p>Linux x64 · <code>v2.8.8</code> · Debian/Ubuntu .deb (8.09 MB) &amp; Portable AppImage (147.94 MB)</p>
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.deb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-deb-dark.svg"><img alt="Download Linux Debian DEB" src="assets/badges/linux-deb-light.svg" width="256"></picture></a>&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-appimage-dark.svg"><img alt="Download Linux Portable AppImage" src="assets/badges/linux-appimage-light.svg" width="256"></picture></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.deb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-deb-dark.svg"><img alt="Download Linux Debian DEB" src="assets/badges/linux-deb-light.svg" width="256"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-appimage-dark.svg"><img alt="Download Linux Portable AppImage" src="assets/badges/linux-appimage-light.svg" width="256"></picture></a>
 </p>
 
 </div>
