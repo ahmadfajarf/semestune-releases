@@ -5,7 +5,7 @@
 A fast, ad-free music and music video player for Android, Windows, macOS, and Linux, built to keep your library private and out of the way.
 
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.10/SemesTune-v3.3.10-stable.apk"><img alt="Android v3.3.10" src="https://img.shields.io/badge/Android-v3.3.10-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.9"><img alt="Windows v2.8.9" src="https://img.shields.io/badge/Windows-v2.8.9-0078D6?style=flat-square&logo=windows11&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_universal.dmg"><img alt="macOS v2.8.8" src="https://img.shields.io/badge/macOS-v2.8.8-52525b?style=flat-square&logo=apple&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.8"><img alt="Linux v2.8.8" src="https://img.shields.io/badge/Linux-v2.8.8-F59E0B?style=flat-square&logo=linux&logoColor=white&labelColor=18181b" /></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.10/SemesTune-v3.3.10-stable.apk"><img alt="Android v3.3.10" src="https://img.shields.io/badge/Android-v3.3.10-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.9"><img alt="Windows v2.8.9" src="https://img.shields.io/badge/Windows-v2.8.9-0078D6?style=flat-square&logo=windows11&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.9/SemesTune_2.8.9_universal.dmg"><img alt="macOS v2.8.9" src="https://img.shields.io/badge/macOS-v2.8.9-52525b?style=flat-square&logo=apple&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.9"><img alt="Linux v2.8.9" src="https://img.shields.io/badge/Linux-v2.8.9-F59E0B?style=flat-square&logo=linux&logoColor=white&labelColor=18181b" /></a>
 <br />
 <a href="./LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-3B82F6?style=flat-square&logo=gnu&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://semestune-web.pages.dev"><img alt="Website semestune-web.pages.dev" src="https://img.shields.io/badge/Website-semestune--web.pages.dev-10B981?style=flat-square&logo=cloudflarepages&logoColor=white&labelColor=18181b" /></a>
 </p>
@@ -41,15 +41,15 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 </p>
 
 <h3>macOS</h3>
-<p>Apple Silicon &amp; Intel (Universal) · <code>v2.8.8</code> · 14.40 MB</p>
+<p>Apple Silicon &amp; Intel (Universal) · <code>v2.8.9</code> · 14.40 MB</p>
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_universal.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/macos-dmg-dark.svg"><img alt="Download macOS Universal DMG" src="assets/badges/macos-dmg-light.svg" width="256"></picture></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.9/SemesTune_2.8.9_universal.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/macos-dmg-dark.svg"><img alt="Download macOS Universal DMG" src="assets/badges/macos-dmg-light.svg" width="256"></picture></a>
 </p>
 
 <h3>Linux</h3>
-<p>Linux x64 · <code>v2.8.8</code> · Debian/Ubuntu .deb (8.09 MB) &amp; Portable AppImage (147.94 MB)</p>
+<p>Linux x64 · <code>v2.8.9</code> · Debian/Ubuntu .deb (8.09 MB) &amp; Portable AppImage (147.93 MB)</p>
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.deb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-deb-dark.svg"><img alt="Download Linux Debian DEB" src="assets/badges/linux-deb-light.svg" width="256"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.8/SemesTune_2.8.8_amd64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-appimage-dark.svg"><img alt="Download Linux Portable AppImage" src="assets/badges/linux-appimage-light.svg" width="256"></picture></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.9/SemesTune_2.8.9_amd64.deb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-deb-dark.svg"><img alt="Download Linux Debian DEB" src="assets/badges/linux-deb-light.svg" width="256"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.9/SemesTune_2.8.9_amd64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-appimage-dark.svg"><img alt="Download Linux Portable AppImage" src="assets/badges/linux-appimage-light.svg" width="256"></picture></a>
 </p>
 
 </div>
@@ -66,9 +66,9 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 | `SemesTune-v3.3.10-stable.apk` | `v3.3.10` (`83`) | `6,656,486` bytes (`6.35 MiB`) | `46EC48342BDC0489F3990F28E2D0FB31EB83C87BB5C8CBBF779EB9D50C48965A` |
 | `SemesTune-2.8.9-portable.exe` | `v2.8.9` | `14,050,816` bytes (`13.40 MiB`) | `2F36FB91E87FE8ED935D14C2F022848248FF5149B5E1943B30FD2B9D06AF1CD9` |
 | `SemesTune-2.8.9-x64-setup.exe` | `v2.8.9` | `5,858,860` bytes (`5.59 MiB`) | `1DA4F2A2526BBFB00A8F84223375B16305F4AD9FC1874434E39051978F00EA3E` |
-| `SemesTune_2.8.8_universal.dmg` | `v2.8.8` | `15,104,350` bytes (`14.40 MiB`) | `CB4593647C60C68B7364AF514E95C05ED5F01250354BEC54887D0AA3D08B451A` |
-| `SemesTune_2.8.8_amd64.deb` | `v2.8.8` | `8,487,376` bytes (`8.09 MiB`) | `6B95DDDEB3D227DDB2E64655A0DED00650BA814AEED4A5521BB3295364943C75` |
-| `SemesTune_2.8.8_amd64.AppImage` | `v2.8.8` | `155,122,168` bytes (`147.94 MiB`) | `02A715E3956C0159DB1BE3E855254928AEFA24DADE3C62912699C1EAED6AF609` |
+| `SemesTune_2.8.9_universal.dmg` | `v2.8.9` | `15,104,214` bytes (`14.40 MiB`) | `E5C7F5E72BC51D9DD809F038846A34107125640BDAB547F26F795537E4552B54` |
+| `SemesTune_2.8.9_amd64.deb` | `v2.8.9` | `8,480,276` bytes (`8.09 MiB`) | `A0707A0C453D4DE86475D05E2D2F9A908D50808DAB22F2323377456E6595E712` |
+| `SemesTune_2.8.9_amd64.AppImage` | `v2.8.9` | `155,118,072` bytes (`147.93 MiB`) | `8F7B386BE7102338BF03AE51A60210A4A3529AE44A9652838AE02F9488639BA4` |
 
 Verify downloaded files on Windows (PowerShell):
 
@@ -79,8 +79,8 @@ Get-FileHash .\SemesTune-v3.3.10-stable.apk, .\SemesTune-2.8.9-portable.exe, .\S
 Verify on macOS / Linux:
 
 ```bash
-shasum -a 256 SemesTune_2.8.8_universal.dmg
-sha256sum SemesTune_2.8.8_amd64.deb SemesTune_2.8.8_amd64.AppImage
+shasum -a 256 SemesTune_2.8.9_universal.dmg
+sha256sum SemesTune_2.8.9_amd64.deb SemesTune_2.8.9_amd64.AppImage
 ```
 
 </details>
@@ -115,7 +115,7 @@ sha256sum SemesTune_2.8.8_amd64.deb SemesTune_2.8.8_amd64.AppImage
 <a id="macos-setup"></a>
 
 ### macOS (`Universal - Apple Silicon & Intel`)
-1. Open `SemesTune_2.8.8_universal.dmg` and drag **SemesTune** into **Applications**.
+1. Open `SemesTune_2.8.9_universal.dmg` and drag **SemesTune** into **Applications**.
 2. Because this open-source build is unsigned, if macOS reports *"App is damaged and can't be opened"*, run this once in Terminal:
    ```bash
    xattr -cr /Applications/SemesTune.app
@@ -124,11 +124,11 @@ sha256sum SemesTune_2.8.8_amd64.deb SemesTune_2.8.8_amd64.AppImage
 <a id="linux-setup"></a>
 
 ### Linux (`x64`)
-1. On Debian, Ubuntu, or Linux Mint, install `SemesTune_2.8.8_amd64.deb` (`sudo apt install ./SemesTune_2.8.8_amd64.deb`).
+1. On Debian, Ubuntu, or Linux Mint, install `SemesTune_2.8.9_amd64.deb` (`sudo apt install ./SemesTune_2.8.9_amd64.deb`).
 2. For the portable AppImage, mark it executable before launching:
    ```bash
-   chmod +x SemesTune_2.8.8_amd64.AppImage
-   ./SemesTune_2.8.8_amd64.AppImage
+   chmod +x SemesTune_2.8.9_amd64.AppImage
+   ./SemesTune_2.8.9_amd64.AppImage
    ```
 
 ---
