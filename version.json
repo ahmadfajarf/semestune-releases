@@ -7,7 +7,7 @@
   "serviceActive": true,
   "minVersionCode": 86,
   "minDesktopVersion": "2.8.12",
-  "shutdownNotice": "SemesTune service is currently unavailable. Thank you for listening.",
+  "shutdownNotice": "",
   "downloadUrl": "https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.13/SemesTune-v3.3.13-stable.apk",
   "releaseNotes": "SemesTune Android v3.3.13 delivers true overlapping dual-player Crossfade (0-12s, shared audio session preserving EQ and Dolby Atmos, 150ms de-click bail-out, custom slim slider, Off by default), native 16:9 MV Picture-in-Picture with play/pause/next controls, instant Playlist and Liked Songs filter/sort, gate-safe One-Click Reset All App Data, and Remote Gate Hardening with 7-day offline grace TTL and 3s Retry cooldown (943/943 unit tests, 16KB ELF64 compliant).",
   "desktopLatestVersion": "2.8.12",
