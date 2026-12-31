@@ -4,7 +4,7 @@
   "apkName": "SemesTune-v3.3.12-stable.apk",
   "apkSize": 6779654,
   "sha256": "B88E91512577821FF590AAE9049C5D7A5DCB14256CCFC7963305988D739148AE",
-  "serviceActive": false,
+  "serviceActive": true,
   "minVersionCode": 41,
   "minDesktopVersion": "2.1.0",
   "shutdownNotice": "SemesTune service is currently unavailable. Thank you for listening.",
