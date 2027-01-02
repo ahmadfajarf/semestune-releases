@@ -5,7 +5,7 @@
 A fast, ad-free music and music video player for Android, Windows, macOS, and Linux, built to keep your library private and out of the way.
 
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.14/SemesTune-v3.3.14-stable.apk"><img alt="Android v3.3.14" src="https://img.shields.io/badge/Android-v3.3.14-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.13"><img alt="Windows v2.8.13" src="https://img.shields.io/badge/Windows-v2.8.13-0078D6?style=flat-square&logo=windows11&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.13/SemesTune_2.8.13_universal.dmg"><img alt="macOS v2.8.13" src="https://img.shields.io/badge/macOS-v2.8.13-52525b?style=flat-square&logo=apple&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.13"><img alt="Linux v2.8.13" src="https://img.shields.io/badge/Linux-v2.8.13-F59E0B?style=flat-square&logo=linux&logoColor=white&labelColor=18181b" /></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.15/SemesTune-v3.3.15-stable.apk"><img alt="Android v3.3.15" src="https://img.shields.io/badge/Android-v3.3.15-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.13"><img alt="Windows v2.8.13" src="https://img.shields.io/badge/Windows-v2.8.13-0078D6?style=flat-square&logo=windows11&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/desktop-v2.8.13/SemesTune_2.8.13_universal.dmg"><img alt="macOS v2.8.13" src="https://img.shields.io/badge/macOS-v2.8.13-52525b?style=flat-square&logo=apple&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://github.com/ahmadfajarf/semestune-releases/releases/tag/desktop-v2.8.13"><img alt="Linux v2.8.13" src="https://img.shields.io/badge/Linux-v2.8.13-F59E0B?style=flat-square&logo=linux&logoColor=white&labelColor=18181b" /></a>
 <br />
 <a href="./LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-3B82F6?style=flat-square&logo=gnu&logoColor=white&labelColor=18181b" /></a>&nbsp;&nbsp;<a href="https://semestune-web.pages.dev"><img alt="Website semestune-web.pages.dev" src="https://img.shields.io/badge/Website-semestune--web.pages.dev-10B981?style=flat-square&logo=cloudflarepages&logoColor=white&labelColor=18181b" /></a>
 </p>
@@ -29,9 +29,9 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 <p>Setup guides: <a href="#android-setup">Android</a> · <a href="#windows-setup">Windows</a> · <a href="#macos-setup">macOS</a> · <a href="#linux-setup">Linux</a></p>
 
 <h3>Android</h3>
-<p>Android 8.0+ · <code>v3.3.14</code> (<code>87</code>) · 6.52 MiB · Universal signed APK (16KB page-size compliant)</p>
+<p>Android 8.0+ · <code>v3.3.15</code> (<code>88</code>) · 6.53 MiB · Universal signed APK (16KB page-size compliant)</p>
 <p>
-<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.14/SemesTune-v3.3.14-stable.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/android-apk-dark.svg"><img alt="Download Android APK" src="assets/badges/android-apk-light.svg" width="256"></picture></a>
+<a href="https://github.com/ahmadfajarf/semestune-releases/releases/download/v3.3.15/SemesTune-v3.3.15-stable.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/android-apk-dark.svg"><img alt="Download Android APK" src="assets/badges/android-apk-light.svg" width="256"></picture></a>
 </p>
 
 <h3>Windows</h3>
@@ -63,7 +63,7 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 
 | File | Version | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `SemesTune-v3.3.14-stable.apk` | `v3.3.14` (`87`) | `6,833,106` bytes (`6.52 MiB`) | `AE1BC660843847032991CA6A876582BAEA11987932A570C4D4EFF5E71B1CA7CF` |
+| `SemesTune-v3.3.15-stable.apk` | `v3.3.15` (`88`) | `6,849,566` bytes (`6.53 MiB`) | `0FDC776583C3895B5E6BAF51ADCE32A605F45521AB397884B575A80A09840F87` |
 | `SemesTune-2.8.13-portable.exe` | `v2.8.13` | `14,179,840` bytes (`13.52 MiB`) | `11496BB7E3B88D2C04DCED5E6020E45494E49960935F528DE02F6A0BF6FC9CC5` |
 | `SemesTune-2.8.13-x64-setup.exe` | `v2.8.13` | `5,917,232` bytes (`5.64 MiB`) | `5A5B70743A78FFF8AEF26ACEA8E8E720AE9A096D8A391F51E234B7370F6B1676` |
 | `SemesTune_2.8.13_universal.dmg` | `v2.8.13` | `15,240,238` bytes (`14.53 MiB`) | `4E4E222819E1A47954ACB229A682EFAF8C12E3D30B050AB2D2755AFE53D7C89F` |
@@ -73,7 +73,7 @@ A fast, ad-free music and music video player for Android, Windows, macOS, and Li
 Verify downloaded files on Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\SemesTune-v3.3.14-stable.apk, .\SemesTune-2.8.13-portable.exe, .\SemesTune-2.8.13-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\SemesTune-v3.3.15-stable.apk, .\SemesTune-2.8.13-portable.exe, .\SemesTune-2.8.13-x64-setup.exe -Algorithm SHA256
 ```
 
 Verify on macOS / Linux:
@@ -89,7 +89,7 @@ sha256sum SemesTune_2.8.13_amd64.deb SemesTune_2.8.13_amd64.AppImage
 
 ## Latest Release Highlights
 
-- **Android `v3.3.14` (`87`):** Global Artist Feed & See All completeness (`musicPlaylistShelfRenderer`/`continuationItemRenderer`/`onResponseReceivedActions`, `visitorData` self-heal, localized & structural shelf classification, official band/VEVO video preservation), Global Lyrics Waterfall & Anti-Corrupt Validation (`Unison`/`LRC.RED` Tier 1 promotion, SimpMusic cross-provider overlap & strict duration/span checks, Portato HTTP 401 cooldown), Unified Seamless Detail UI (full-bleed `DstIn` heroes, ambient mesh backdrop, glass Filter/Sort pills, floating right-aligned Sort overlay), Queue bottom-tap fix, Desktop-parity Remote Gate lock screen, and Pure Black OLED default OFF with one-time migration (`973/973` tests, 16KB ELF64 compliant).
+- **Android `v3.3.15` (`88`):** Security hardening (download path traversal guard, bounded 20 MiB backup reader, non-LAN cleartext downgrade block, AndroidKeyStore AES-256-GCM Remote Gate vault, version sanitizer, explicit `PoTokenWebView` SSL cancel), auto-advance reliability & lyrics sync fix (per-client `ANDROID_VR` `LOGIN_REQUIRED` isolation, cooldown-aware single-wait recovery without retry storms, lyrics clock locked to `playbackClockAnchor.isPlaying`), and mid-song streaming stability (unthrottled `IOS_PRODUCER` priority, `VISIONOS` chunk-2 non-empty probe, premature 0-byte EOF guard, exact `(itag, lmt, totalFileLength)` mid-stream refresh compatibility, and persistent identity-scoped `${videoId}_${itag}_${clen}` `SimpleCache` keys with legacy cache purge; `995/995` tests, 16KB ELF64 compliant).
 - **Desktop `v2.8.13` (Windows, macOS Universal, Linux x64):** Global Artist Feed & See All completeness (localized & structural shelf classification, widescreen Videos See All, `visitorData` self-heal), Global Lyrics Waterfall & Anti-Corrupt Validation (`Unison`/`LRC.RED` Tier 1 promotion, Tier 1->2 word-sync escalation, SimpMusic cross-provider overlap & strict duration/span checks, Portato HTTP 401 cooldown), full-bleed Artist hero, smart per-zone adaptive TitleBar, cover-driven detail ambient mesh including Search-opened details, Popular Playlist detail with hydrated durations, clean Miniplayer pill, Settings back button, and Unified Global Hover System (`313/313` Rust + `37/37` TS tests).
 
 ---
@@ -97,7 +97,7 @@ sha256sum SemesTune_2.8.13_amd64.deb SemesTune_2.8.13_amd64.AppImage
 ## What Makes SemesTune Nice to Use
 
 - **Audio & MV switching with synced lyrics:** Switch between studio audio and official music videos while keeping your timestamp, with word-synced lyrics from 12 active providers (including Unison, LRC.RED, BetterLyrics, and NetEase), translation, and romanization.
-- **Lightweight & battery-friendly:** Built natively in Kotlin + Jetpack Compose (~6.52 MiB APK, 16KB page-size compliant) and Rust + Tauri (~5.64 MiB Setup / ~13.52 MiB Portable), with adaptive LTPO refresh and idle throttling.
+- **Lightweight & battery-friendly:** Built natively in Kotlin + Jetpack Compose (~6.53 MiB APK, 16KB page-size compliant) and Rust + Tauri (~5.64 MiB Setup / ~13.52 MiB Portable), with adaptive LTPO refresh and idle throttling.
 - **Optional E2EE SemesTune Connect:** Pair your phone and PC over local Wi-Fi for remote playback control and 1-tap handoff (`P-256` + `AES-256-GCM`, 6-digit SAS verification, zero-permission QR pairing).
 - **Local-first library + private Google Drive backup:** Works with zero account and zero telemetry. If you opt in under `Library > Backup`, backups go only to your private hidden `appDataFolder` (`drive.appdata` scope only; never accesses other Drive files or uploads passwords/cookies).
 - **10 languages & offline downloads:** Full localization across English, Indonesian, Malay, Japanese, Korean, Chinese, Spanish, Portuguese, French, and German, plus offline listening and Dynamic Island controls on Windows.
@@ -109,7 +109,7 @@ sha256sum SemesTune_2.8.13_amd64.deb SemesTune_2.8.13_amd64.AppImage
 <a id="android-setup"></a>
 
 ### Android
-1. Download `SemesTune-v3.3.14-stable.apk` above.
+1. Download `SemesTune-v3.3.15-stable.apk` above.
 2. If prompted, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install** and open SemesTune. No account is needed to start listening.
 
